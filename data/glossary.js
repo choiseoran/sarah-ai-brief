@@ -19,7 +19,7 @@ SAB.glossary = [
       "en": "A program that calls tools, reads the results, and decides its next step without a human directing each move — unlike a chatbot, which answers once per question."
     },
     "firstSeen": "2026-09-01",
-    "count": 242,
+    "count": 244,
     "plain": {
       "ko": "목표를 주면 필요한 도구를 쓰며 여러 단계의 일을 수행하는 AI입니다."
     }
@@ -51,7 +51,7 @@ SAB.glossary = [
       "en": "Publishing a trained model’s parameter files so anyone can download and run it on their own hardware — distinct from full open source, which also releases the data and training code."
     },
     "firstSeen": "2026-09-01",
-    "count": 20,
+    "count": 21,
     "plain": {
       "ko": "학습을 마친 AI의 핵심 설정값을 내려받아 직접 실행할 수 있도록 공개한 것입니다."
     }
@@ -950,7 +950,7 @@ SAB.glossary = [
       "ko": "파일을 누가 만들었고 나중에 바뀌지 않았는지 확인해 주는 전자 도장이다."
     },
     "firstSeen": "2026-10-18",
-    "count": 3
+    "count": 4
   },
   {
     "id": "operational-technology",
@@ -1384,7 +1384,7 @@ SAB.glossary = [
       "ko": "나라가 외국 기술에 기대지 않고 직접 만들어 운영하는 AI를 말한다."
     },
     "firstSeen": "2026-11-06",
-    "count": 5
+    "count": 6
   },
   {
     "id": "decompilation",
@@ -1636,7 +1636,7 @@ SAB.glossary = [
       "ko": "AI로 실제 사람이 하지 않은 말이나 행동을 진짜처럼 꾸며 만든 영상이나 사진이다."
     },
     "firstSeen": "2026-11-18",
-    "count": 3
+    "count": 4
   },
   {
     "id": "hyperparameter",
@@ -1748,6 +1748,20 @@ SAB.glossary = [
       "ko": "로봇 같은 기계에 들어가 현실에서 직접 몸을 움직이는 인공지능."
     },
     "firstSeen": "2026-11-28",
+    "count": 2
+  },
+  {
+    "id": "post-quantum-cryptography",
+    "term": {
+      "ko": "양자내성암호(PQC)"
+    },
+    "definition": {
+      "ko": "양자컴퓨터가 상용화되어도 쉽게 풀리지 않도록 설계한 암호 기술이다. 지금 널리 쓰이는 일부 암호는 양자컴퓨터로 빠르게 해독될 수 있어 이를 대체하려고 만들어졌다."
+    },
+    "plain": {
+      "ko": "미래의 양자컴퓨터로도 풀기 어렵게 만든 새로운 암호 방식이다."
+    },
+    "firstSeen": "2026-11-29",
     "count": 1
   }
 ];
