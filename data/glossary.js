@@ -19,7 +19,7 @@ SAB.glossary = [
       "en": "A program that calls tools, reads the results, and decides its next step without a human directing each move — unlike a chatbot, which answers once per question."
     },
     "firstSeen": "2026-09-01",
-    "count": 244,
+    "count": 245,
     "plain": {
       "ko": "목표를 주면 필요한 도구를 쓰며 여러 단계의 일을 수행하는 AI입니다."
     }
@@ -684,7 +684,7 @@ SAB.glossary = [
       "ko": "거의 모든 면에서 사람보다 훨씬 똑똑한 AI를 가리키는 말이다."
     },
     "firstSeen": "2026-09-30",
-    "count": 3
+    "count": 4
   },
   {
     "id": "world-model",
@@ -1426,7 +1426,7 @@ SAB.glossary = [
       "ko": "나라가 안보 때문에 특정 물건을 아무에게나 팔지 못하게 막는 제도."
     },
     "firstSeen": "2026-11-08",
-    "count": 5
+    "count": 6
   },
   {
     "id": "motion-retargeting",
@@ -1748,7 +1748,7 @@ SAB.glossary = [
       "ko": "로봇 같은 기계에 들어가 현실에서 직접 몸을 움직이는 인공지능."
     },
     "firstSeen": "2026-11-28",
-    "count": 2
+    "count": 3
   },
   {
     "id": "post-quantum-cryptography",
@@ -1762,6 +1762,6 @@ SAB.glossary = [
       "ko": "미래의 양자컴퓨터로도 풀기 어렵게 만든 새로운 암호 방식이다."
     },
     "firstSeen": "2026-11-29",
-    "count": 1
+    "count": 2
   }
 ];
