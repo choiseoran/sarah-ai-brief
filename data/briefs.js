@@ -14,6 +14,425 @@ window.SAB = window.SAB || {};
 
 SAB.briefs = [
   {
+    "date": "2026-12-01",
+    "weekday": {
+      "ko": "화요일"
+    },
+    "type": "daily",
+    "edition": "partial",
+    "note": {
+      "ko": "오늘은 9건입니다. 오늘은 종합 인사이트를 생략했습니다. 요약 규격을 맞추지 못한 1건도 뺐습니다. 자리를 채우려고 RSS 요약만 보고 쓰지는 않습니다."
+    },
+    "funnel": {
+      "collected": 1954,
+      "window24h": 99,
+      "excluded": 41,
+      "deduped": 55,
+      "fetchFailed": 3,
+      "scored": 52,
+      "published": 9
+    },
+    "insight": {
+      "omitted": true,
+      "title": {
+        "ko": "오늘은 종합 인사이트를 생략했습니다."
+      },
+      "body": {
+        "ko": []
+      }
+    },
+    "articles": [
+      {
+        "id": "2026-12-01-01",
+        "rank": 1,
+        "title": {
+          "ko": "오픈AI, 애플이 영업비밀 빼가고 부품 공급망 막는다며 맞소송"
+        },
+        "short": {
+          "title": {
+            "ko": "오픈AI, 애플에 맞소송"
+          },
+          "summary": {
+            "ko": "오픈AI가 애플이 영업비밀을 빼가고 부품 업체를 위협해 자사 기기 개발을 막았다며 소송을 냈다."
+          },
+          "implication": {
+            "ko": "AI 경쟁이 기기로 번지면서 부품을 누가 확보하느냐가 승부처가 됐다."
+          }
+        },
+        "source": "Ars Technica",
+        "sourceType": "tech",
+        "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions",
+        "publishedAt": "2026-11-30T14:40:03.000Z",
+        "topic": "data",
+        "score": 59,
+        "scoreParts": {
+          "weight": 0.85,
+          "cross": 0.25,
+          "fresh": 0.65
+        },
+        "crossRefs": [
+          {
+            "source": "The Verge",
+            "url": "https://theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+          }
+        ],
+        "summary": {
+          "ko": [
+            "오픈AI가 애플이 영업비밀을 빼가고 하드웨어 공급업체를 위협해 자사 기기 개발을 방해했다며 금요일 캘리포니아 법원에 소송을 냈다. 애플이 올여름 오픈AI가 기밀을 훔쳤다며 먼저 제기한 소송에 대한 맞대응이다.",
+            "오픈AI는 지난해 5월 애플 전 디자인 총책임자 조니 아이브의 스튜디오 io를 64억 달러에 인수해 개인용 기기를 준비하고 있다. 애플은 7월 오픈AI 최고하드웨어책임자 탕 탄 등 전 직원들이 제품 개발과 공급망 기밀을 넘겼다고 주장했고, 법원은 오픈AI에 애플 기밀 사용 중단을 명령했다."
+          ]
+        },
+        "implication": {
+          "ko": "AI 기업의 경쟁 무대가 소프트웨어에서 기기로 옮겨 가면서 부품 공급망 자체가 다툼의 대상이 됐다. 애플이 선점한 공급업체를 신생 기기 업체가 확보할 수 있느냐가 오픈AI 하드웨어 출시의 실제 관문이 된다."
+        },
+        "terms": []
+      },
+      {
+        "id": "2026-12-01-02",
+        "rank": 2,
+        "title": {
+          "ko": "밸브, 출시 게임 급증에 2027년 2월 스팀 넥스트 페스트 취소"
+        },
+        "short": {
+          "title": {
+            "ko": "밸브, 게임 홍수에 2월 데모 행사 취소"
+          },
+          "summary": {
+            "ko": "밸브가 출시 게임 급증으로 심사가 밀리자 2027년 2월 스팀 넥스트 페스트를 취소했다."
+          },
+          "implication": {
+            "ko": "AI로 게임 만들기가 쉬워지자 이제는 플랫폼의 심사 인력이 새 병목이 됐다."
+          }
+        },
+        "source": "Ars Technica",
+        "sourceType": "tech",
+        "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos",
+        "publishedAt": "2026-11-30T22:19:21.000Z",
+        "topic": "society",
+        "score": 58,
+        "scoreParts": {
+          "weight": 0.85,
+          "cross": 0,
+          "fresh": 0.97
+        },
+        "crossRefs": [],
+        "summary": {
+          "ko": [
+            "밸브가 2027년 2월로 예정됐던 데모 행사 스팀 넥스트 페스트를 취소했다. 스팀 출시 게임이 크게 늘면서 3~5영업일이던 심사가 일부 경우 몇 주씩 밀리고 있다는 이유다.",
+            "SteamDB 집계로 스팀 월간 출시작은 2025년 10월 약 2,000개에서 2026년 10월 3,765개로 늘었다. 한 레딧 사용자 분석에서는 2026년 출시작의 40% 남짓이 AI 사용을 자진 공개했고, 10월 출시작은 그 비율이 50%에 가까웠다."
+          ]
+        },
+        "implication": {
+          "ko": "AI 도구로 게임 제작 문턱이 낮아지자 병목이 개발에서 유통 플랫폼의 심사와 노출로 옮겨 가고 있다. 밸브가 인력 충원과 추천 무작위성 도입에 나선 것은 공급이 늘수록 무명 작품이 묻히는 구조를 플랫폼이 직접 손봐야 한다는 신호다."
+        },
+        "terms": [
+          "ai-slop",
+          "decompilation"
+        ]
+      },
+      {
+        "id": "2026-12-01-03",
+        "rank": 3,
+        "title": {
+          "ko": "아모데이, AI로 차세대 모델 개발 시 60~90일 대기 의무화 제안"
+        },
+        "short": {
+          "title": {
+            "ko": "아모데이, AI 개발 '제한속도' 법제화 제안"
+          },
+          "summary": {
+            "ko": "AI로 다음 세대 모델을 만들기 전에 60~90일을 기다리게 하자는 입법 제안이다. 앤트로픽은 자체적으로 14일 대기를 시험 도입한다."
+          },
+          "implication": {
+            "ko": "AI 회사가 스스로 개발 속도를 늦추자고 나선 만큼 앞으로 규제 논의의 기준점이 될 수 있다."
+          }
+        },
+        "source": "The Verge",
+        "sourceType": "industry",
+        "url": "https://theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+        "publishedAt": "2026-11-30T15:10:04.000Z",
+        "topic": "policy",
+        "score": 58,
+        "scoreParts": {
+          "weight": 0.8,
+          "cross": 0.25,
+          "fresh": 0.67
+        },
+        "crossRefs": [
+          {
+            "source": "전자신문",
+            "url": "https://etnews.com/20261201000002"
+          }
+        ],
+        "summary": {
+          "ko": [
+            "앤트로픽 CEO 다리오 아모데이가 프런티어 AI 규제 입법안을 담은 장문의 글을 공개하고, AI를 써서 차세대 모델을 개발하는 속도에 '제한속도'를 두자고 제안했다. 목적은 사람의 개입이나 이해 없이 AI가 다음 세대 모델을 스스로 만들어 내는 재귀적 자기 개선을 막는 것이며, 그는 AI가 아직 그 단계에 이르지 않았다고 밝혔다.",
+            "그는 기업이 프런티어 모델을 다음 세대 개발에 쓰기 전에 60~90일을 기다리도록 강제하자고 제안했다. 앤트로픽은 실험으로 학습을 마친 프런티어 모델에 14일 대기 기간을 적용하고, 안전·보안 보강을 위해 차기 모델의 사전학습을 최소 6주 늦추겠다고 밝혔다."
+          ]
+        },
+        "implication": {
+          "ko": "선두 AI 개발사가 개발 속도의 상한을 구체적인 일수로 제시하면서, 규제 논의의 대상이 모델의 성능에서 개발 주기 자체로 넓어질 근거가 생겼다. 다만 자사에 적용한 14일이 제안한 60~90일에 크게 못 미친다는 점은 업계 전체가 함께 묶이지 않으면 한 회사만 멈추기 어렵다는 현실을 보여 준다."
+        },
+        "terms": [
+          "recursive-self-improvement",
+          "frontier-model",
+          "alignment"
+        ]
+      },
+      {
+        "id": "2026-12-01-04",
+        "rank": 4,
+        "title": {
+          "ko": "아마존, AI 에이전트가 직접 편집하는 문서·표·슬라이드 앱 공개"
+        },
+        "short": {
+          "title": {
+            "ko": "아마존, AI 에이전트 오피스 앱 공개"
+          },
+          "summary": {
+            "ko": "아마존이 AI 비서가 직접 내용을 고치는 기업용 문서·표·발표 앱 3종을 발표했다."
+          },
+          "implication": {
+            "ko": "AI가 업무 문서를 대신 고치게 되면서 사무용 소프트웨어 경쟁이 다시 열리고 있다는 신호다."
+          }
+        },
+        "source": "Ars Technica",
+        "sourceType": "tech",
+        "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents",
+        "publishedAt": "2026-11-30T20:13:36.000Z",
+        "topic": "products",
+        "score": 56,
+        "scoreParts": {
+          "weight": 0.85,
+          "cross": 0,
+          "fresh": 0.88
+        },
+        "crossRefs": [],
+        "summary": {
+          "ko": [
+            "아마존이 기업용 문서 작성·스프레드시트·프레젠테이션 앱인 Quick Docs, Quick Sheets, Quick Slides를 발표했다. 앱에 내장된 AI 에이전트는 데이터를 갱신하고 댓글을 달며, 사람이 확인할 수 있도록 수정 내역이 기록되는 방식으로 문서를 직접 고친다.",
+            "새 앱들은 2025년 10월 출시된 기업용 AI 비서 AWS Quick의 일부다. 아마존은 2014년 WorkDocs로 생산성 소프트웨어 시장에 처음 진출했지만 마이크로소프트와 구글에 밀려 2025년에 서비스를 종료했다."
+          ]
+        },
+        "implication": {
+          "ko": "AI 에이전트가 문서 편집을 직접 맡으면서 사무용 소프트웨어의 경쟁 기준이 기존 사용자 기반에서 에이전트의 업무 처리 능력으로 옮겨 가고 있다. 한 번 실패한 아마존이 다시 뛰어든 것은 AI가 기존 강자의 우위를 흔들 틈을 만들었다고 판단했기 때문이다."
+        },
+        "terms": [
+          "agent"
+        ]
+      },
+      {
+        "id": "2026-12-01-05",
+        "rank": 5,
+        "title": {
+          "ko": "칼리지보드, AI 활용 해킹으로 SAT·AP 응시자 정보 유출"
+        },
+        "short": {
+          "title": {
+            "ko": "SAT 주관사, AI 활용 해킹에 정보 유출"
+          },
+          "summary": {
+            "ko": "SAT를 주관하는 칼리지보드가 응시자 이름과 이메일이 유출됐다고 밝혔다. 공격에는 AI 해킹 도구가 쓰였을 수 있다고 했다."
+          },
+          "implication": {
+            "ko": "AI 도구로 해킹이 몇 시간 만에 끝나는 만큼, 기관마다 계정 보안 기본기부터 다시 살펴야 한다."
+          }
+        },
+        "source": "The Verge",
+        "sourceType": "industry",
+        "url": "https://theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+        "publishedAt": "2026-11-30T20:32:52.000Z",
+        "topic": "safety",
+        "score": 55,
+        "scoreParts": {
+          "weight": 0.8,
+          "cross": 0,
+          "fresh": 0.9
+        },
+        "crossRefs": [],
+        "summary": {
+          "ko": [
+            "미국 칼리지보드가 SAT·AP 시험과 관련된 학생과 전문가의 이름·이메일 주소가 유출되는 침해 사고를 겪었다고 밝혔다. 칼리지보드는 공격자가 계정 생성과 학자금 지원 신청에 쓰이는 시스템에 접근하는 데 정교한 AI 도구를 썼을 수 있으며, 시험 점수와 문항 저장소에 부적절하게 접근한 증거는 없다고 설명했다.",
+            "칼리지보드는 이번 사고에 오픈소스 AI 공격 플랫폼 ARTEX가 쓰인 흔적이 있다고 NPR에 말했으며, FBI는 이 도구로 일부 침입이 첫 표적 설정부터 관리자 권한 확보까지 3시간이 채 걸리지 않았다고 밝혔다. 로이터에 따르면 다수의 보안 업체에서 10월 사고 건수가 AI 때문에 30~100% 늘었고, 일부 업체는 고객을 돌려보내고 있다."
+          ]
+        },
+        "implication": {
+          "ko": "AI 공격 도구가 침입 속도를 몇 시간 단위로 줄이면서, 대규모 개인정보를 가진 교육·공공 기관도 방어 시간을 확보하기 어려워졌다. 보안 업체마저 수요를 감당하지 못하는 상황이라 각 조직이 계정 생성·비밀번호 재설정 같은 기본 경로부터 스스로 점검해야 할 때다."
+        },
+        "terms": []
+      },
+      {
+        "id": "2026-12-01-06",
+        "rank": 6,
+        "title": {
+          "ko": "오픈AI, 초지능의 인간 추월 폭 제한하는 업계 공통 안전 기준 촉구"
+        },
+        "short": {
+          "title": {
+            "ko": "오픈AI, 초지능 공통 안전 기준 촉구"
+          },
+          "summary": {
+            "ko": "오픈AI 경영진은 AI가 인간 지능을 넘어서는 정도에 한계를 두고, 성능이 오를 때마다 안전성을 증명하는 업계 공통 규칙을 만들자고 제안했다."
+          },
+          "implication": {
+            "ko": "안전을 지킨 회사만 손해 보지 않으려면 경쟁사들이 함께 동의해야 한다."
+          }
+        },
+        "source": "전자신문",
+        "sourceType": "domestic",
+        "url": "https://etnews.com/20261201000003",
+        "publishedAt": "2026-11-30T21:56:38.000Z",
+        "topic": "safety",
+        "score": 54,
+        "scoreParts": {
+          "weight": 0.75,
+          "cross": 0,
+          "fresh": 0.96
+        },
+        "crossRefs": [],
+        "summary": {
+          "ko": [
+            "샘 올트먼 오픈AI CEO와 그레그 브록먼 사장은 30일(현지시간) 공식 홈페이지에 '인류는 미래에 대한 통제권을 유지해야 한다'는 글을 함께 올렸다. 이들은 초지능이 인간 지능을 넘어서는 수준에 한계를 두고, 성능이 단계별 임계치를 넘을 때마다 안전장치를 입증하게 하는 업계 공통 기준을 촉구했다.",
+            "오픈AI는 공통 평가 지표로 당혹도(perplexity)를 다른 지표와 함께 쓰고, 첫 번째 임계치를 넘었는지는 모니터링 가능성을 기준으로 판단하자고 제안했다. 오픈AI는 9월에 자사 최고 성능 모델의 학습과 평가를 일시 중단했다고 밝혔고, 자사 모델의 당혹도 변화 추이를 공개하기로 했다."
+          ]
+        },
+        "implication": {
+          "ko": "이번 제안의 핵심은 안전 규칙을 지키는 기업이 경쟁에서 손해를 보지 않도록 모든 기업에 같은 규칙을 적용하자는 데 있다. 오픈AI가 학습을 멈춘 비용을 직접 치른 만큼, 경쟁사들이 같은 기준을 받아들이는지가 이 제안이 실제로 효력을 가질지 가르는 시험대가 된다."
+        },
+        "terms": [
+          "superintelligence",
+          "alignment",
+          "frontier-model"
+        ]
+      },
+      {
+        "id": "2026-12-01-07",
+        "rank": 7,
+        "title": {
+          "ko": "앤트로픽 수학자, 클로드 도움으로 리만 가설 풀어… 다음은 의학인가"
+        },
+        "short": {
+          "title": {
+            "ko": "AI 도움으로 리만 가설 풀려"
+          },
+          "summary": {
+            "ko": "앤트로픽 수학자가 AI 클로드의 도움으로 수학 최대 난제인 리만 가설을 풀었다."
+          },
+          "implication": {
+            "ko": "정답 확인이 빠른 수학과 달리 신약은 사람 대상 시험에 수년이 걸려 같은 속도를 기대하기 어렵다."
+          }
+        },
+        "source": "MIT Technology Review",
+        "sourceType": "tech",
+        "url": "https://technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
+        "publishedAt": "2026-11-30T18:19:07.000Z",
+        "topic": "models",
+        "score": 54,
+        "scoreParts": {
+          "weight": 0.85,
+          "cross": 0,
+          "fresh": 0.8
+        },
+        "crossRefs": [],
+        "summary": {
+          "ko": [
+            "앤트로픽 소속 수학자 레벤트 알푀주가 AI 챗봇 클로드의 도움을 받아 수학 최대 난제로 꼽히는 리만 가설을 풀었다고 발표했다. 1998년 필즈상 수상자 티머시 가워스는 이를 수학사의 놀라운 순간이라 평가하면서도 앞으로 무엇이 올지는 분명하지 않다고 말했다.",
+            "노바티스 CEO 바스 나라심한은 인류가 인체에서 일어나는 일의 약 5%만 이해한다며 AI가 10년 안에 암을 치료하지는 못한다고 말했다. 그는 AI가 신약 개발 기간을 평균 12년에서 8년으로 줄이는 것이 최선일 수 있다고 밝혔다."
+          ]
+        },
+        "implication": {
+          "ko": "수학의 돌파는 컴퓨터로 정답을 빠르게 검증할 수 있었기에 가능했고, 사람 대상 임상시험이 필요한 의학에는 그 속도가 그대로 옮겨가지 않는다. AI 기업의 질병 정복 약속을 따질 때는 모델 성능보다 검증 주기의 길이를 먼저 봐야 한다."
+        },
+        "terms": [
+          "riemann-hypothesis"
+        ]
+      },
+      {
+        "id": "2026-12-01-08",
+        "rank": 8,
+        "title": {
+          "ko": "네토미, 오픈AI 모델로 방문자마다 실시간 재구성되는 기업 웹사이트 도구 공개"
+        },
+        "short": {
+          "title": {
+            "ko": "방문자마다 바뀌는 기업 웹사이트 등장"
+          },
+          "summary": {
+            "ko": "네토미가 오픈AI 모델로 고객 행동에 맞춰 웹사이트 화면을 실시간으로 바꾸는 도구를 공개했다."
+          },
+          "implication": {
+            "ko": "기업 AI가 상담 창을 넘어 웹사이트 전체를 움직이기 시작했다는 뜻이다."
+          }
+        },
+        "source": "OpenAI Blog",
+        "sourceType": "primary",
+        "url": "https://openai.com/business/customer-stories/netomi-2026",
+        "publishedAt": "2026-11-30T08:00:00.000Z",
+        "topic": "enterprise",
+        "score": 50,
+        "scoreParts": {
+          "weight": 1,
+          "cross": 0,
+          "fresh": 0.38
+        },
+        "crossRefs": [],
+        "summary": {
+          "ko": [
+            "고객 서비스 AI 기업 네토미가 오픈AI 모델을 활용해 기업 웹사이트와 앱을 방문자별로 실시간 조정하는 'ADX 스튜디오'를 공개했다. 이 도구는 구매 이력, 체류 시간, 재고 변화 같은 신호를 받아 브랜드 정책 안에서 콘텐츠·혜택·화면 배치를 함께 바꾼다.",
+            "네토미가 만든 브랜드 디지털 지도는 상품·콘텐츠·정책·행동을 노드로 삼아 수백만 개의 노드와 수천만 개의 연결을 담을 수 있다. 네토미는 방문 전에 이 지도에 추론 결과를 미리 저장해 두고, 방문 중에는 바뀐 부분만 새로 추론해 수십억 건의 방문에서도 속도와 비용을 맞추겠다고 밝혔다."
+          ]
+        },
+        "implication": {
+          "ko": "기업 AI의 무대가 상담 챗봇 창에서 웹사이트 화면 전체로 옮겨 가고 있다는 신호다. 핵심은 모델 성능보다 미리 추론해 두고 바뀐 부분만 다시 계산하는 설계로, 웹의 응답 속도와 비용 한계를 넘는 방식이 실제 도입의 관건이 된다."
+        },
+        "terms": [
+          "agent",
+          "frontier-model"
+        ]
+      },
+      {
+        "id": "2026-12-01-09",
+        "rank": 9,
+        "title": {
+          "ko": "美 디트로이트 보안업체, ChatGPT 'dot'를 비서로 삼아 소기업용 보안 코치 출시 준비"
+        },
+        "short": {
+          "title": {
+            "ko": "AI 비서로 보안 코치 만든 소기업"
+          },
+          "summary": {
+            "ko": "미국 소규모 보안업체가 ChatGPT의 AI 비서 dot으로 업무를 조율하며 소기업용 보안 안내 서비스를 만들었다. 이 비서는 출시 전 결제 오류도 찾아냈다."
+          },
+          "implication": {
+            "ko": "전담 인력이 없는 작은 회사도 AI 비서로 업무 관리와 품질 점검을 해낼 수 있다는 사례다."
+          }
+        },
+        "source": "OpenAI Blog",
+        "sourceType": "primary",
+        "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+        "publishedAt": "2026-11-30T00:00:00.000Z",
+        "topic": "enterprise",
+        "score": 41,
+        "scoreParts": {
+          "weight": 1,
+          "cross": 0,
+          "fresh": 0.04
+        },
+        "crossRefs": [],
+        "summary": {
+          "ko": [
+            "디트로이트의 보안 서비스 기업 Smart Biz iT가 OpenAI의 dot을 비서실장처럼 쓰며 소기업용 보안 코치 SecuriNav를 개발했다고 OpenAI가 고객 사례로 소개했다. 창업자 숀 손턴은 Alfred라는 이름의 dot에게 요청 분류, 일정 정리, 후속 조치 관리, 제품 개발 조율을 맡긴다.",
+            "Alfred는 출시 전 점검에서 처음 가입한 고객이 결제 단계까지 갈 수 없는 결제 흐름 오류를 찾아냈다. 손턴은 dot 덕분에 결정할 일을 확인하려고 다섯 곳을 따로 살피지 않아도 된다고 말했다."
+          ]
+        },
+        "implication": {
+          "ko": "AI 에이전트의 쓰임새가 개별 답변에서 여러 작업을 묶어 관리하는 조율자로 옮겨 가고 있다는 사례다. 보안팀이 없는 소규모 회사도 이런 도구로 출시 전 결함을 잡을 수 있다는 점에서 작은 팀이 먼저 효과를 볼 영역이다."
+        },
+        "terms": []
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "weekday": {
       "ko": "월요일"

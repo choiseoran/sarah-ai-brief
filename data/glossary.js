@@ -19,7 +19,7 @@ SAB.glossary = [
       "en": "A program that calls tools, reads the results, and decides its next step without a human directing each move — unlike a chatbot, which answers once per question."
     },
     "firstSeen": "2026-09-01",
-    "count": 245,
+    "count": 247,
     "plain": {
       "ko": "목표를 주면 필요한 도구를 쓰며 여러 단계의 일을 수행하는 AI입니다."
     }
@@ -83,7 +83,7 @@ SAB.glossary = [
       "en": "The field — and the property — of getting a model to act in line with human intent and values. Treated as a separate problem from raw capability."
     },
     "firstSeen": "2026-09-01",
-    "count": 29,
+    "count": 31,
     "plain": {
       "ko": "AI가 사람의 의도와 가치에 맞게 행동하도록 만드는 일입니다."
     }
@@ -163,7 +163,7 @@ SAB.glossary = [
       "en": "A term for the most advanced large-scale AI models at the current state of the art. Because their capabilities are broad, regulators treat them as a separate category subject to extra review, on the view that they carry national-security-relevant risks such as cyberattack or weapons development."
     },
     "firstSeen": "2026-09-03",
-    "count": 82,
+    "count": 85,
     "plain": {
       "ko": "현재 가장 앞선 수준의 성능을 가진 AI를 가리키는 말입니다."
     }
@@ -303,7 +303,7 @@ SAB.glossary = [
       "ko": "AI가 사람의 개입 없이 스스로 자신의 성능을 높이고, 그렇게 개선된 능력으로 다시 자신을 개선하는 과정을 뜻한다. 한 번 시작되면 개선 속도가 점점 빨라질 수 있어 통제 시점을 놓칠 위험이 안전 논의의 핵심 쟁점으로 꼽힌다."
     },
     "firstSeen": "2026-09-08",
-    "count": 16,
+    "count": 17,
     "plain": {
       "ko": "AI가 자신의 성능을 높이고, 개선된 능력으로 다시 자신을 개선하는 과정입니다."
     }
@@ -471,7 +471,7 @@ SAB.glossary = [
       "ko": "AI 가 대량으로 생성해 인터넷에 뿌리는 저품질 콘텐츠를 가리키는 속어다. 사람이 검토하지 않고 자동으로 만들어져 정보 가치가 낮고 양만 많다는 뜻에서 '찌꺼기'라는 이름이 붙었다. 검색 결과, 소셜미디어, 이메일을 채워 진짜 정보를 찾기 어렵게 만드는 문제로 지적된다."
     },
     "firstSeen": "2026-09-15",
-    "count": 12,
+    "count": 13,
     "plain": {
       "ko": "AI로 대량 생산한, 정보 가치가 낮은 글이나 이미지 같은 콘텐츠를 뜻합니다."
     }
@@ -684,7 +684,7 @@ SAB.glossary = [
       "ko": "거의 모든 면에서 사람보다 훨씬 똑똑한 AI를 가리키는 말이다."
     },
     "firstSeen": "2026-09-30",
-    "count": 4
+    "count": 5
   },
   {
     "id": "world-model",
@@ -1398,7 +1398,7 @@ SAB.glossary = [
       "ko": "완성된 프로그램 파일을 거꾸로 풀어 사람이 고칠 수 있는 설계도 형태로 되돌리는 작업이다."
     },
     "firstSeen": "2026-11-07",
-    "count": 1
+    "count": 2
   },
   {
     "id": "ai-factory",
@@ -1763,5 +1763,19 @@ SAB.glossary = [
     },
     "firstSeen": "2026-11-29",
     "count": 2
+  },
+  {
+    "id": "riemann-hypothesis",
+    "term": {
+      "ko": "리만 가설"
+    },
+    "definition": {
+      "ko": "1859년 수학자 베른하르트 리만이 제시한 소수(1과 자기 자신으로만 나뉘는 수)의 분포에 관한 추측이다. 160년 넘게 증명되지 않아 수학에서 가장 유명한 미해결 문제로 꼽혀 왔다. 증명되면 소수가 얼마나 고르게 퍼져 있는지를 정확히 알 수 있게 된다."
+    },
+    "plain": {
+      "ko": "소수가 어떤 규칙으로 흩어져 있는지에 관한, 오랫동안 풀리지 않은 수학 문제다."
+    },
+    "firstSeen": "2026-12-01",
+    "count": 1
   }
 ];
