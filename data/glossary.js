@@ -19,7 +19,7 @@ SAB.glossary = [
       "en": "A program that calls tools, reads the results, and decides its next step without a human directing each move — unlike a chatbot, which answers once per question."
     },
     "firstSeen": "2026-09-01",
-    "count": 252,
+    "count": 256,
     "plain": {
       "ko": "목표를 주면 필요한 도구를 쓰며 여러 단계의 일을 수행하는 AI입니다."
     }
@@ -67,7 +67,7 @@ SAB.glossary = [
       "en": "A fixed problem set used to measure model capability. Scores inflate once the questions leak into training data, which is pushing the field toward held-out, private sets."
     },
     "firstSeen": "2026-09-01",
-    "count": 37,
+    "count": 38,
     "plain": {
       "ko": "정해진 문제로 AI의 실력을 비교하는 시험입니다."
     }
@@ -83,7 +83,7 @@ SAB.glossary = [
       "en": "The field — and the property — of getting a model to act in line with human intent and values. Treated as a separate problem from raw capability."
     },
     "firstSeen": "2026-09-01",
-    "count": 31,
+    "count": 32,
     "plain": {
       "ko": "AI가 사람의 의도와 가치에 맞게 행동하도록 만드는 일입니다."
     }
@@ -99,7 +99,7 @@ SAB.glossary = [
       "en": "Deliberately attacking a model before release to surface harmful outputs and bypasses, run by internal teams or outside experts."
     },
     "firstSeen": "2026-09-01",
-    "count": 22,
+    "count": 23,
     "plain": {
       "ko": "문제를 미리 찾으려고 AI를 일부러 공격하거나 곤란한 질문을 하는 점검입니다."
     }
@@ -115,7 +115,7 @@ SAB.glossary = [
       "en": "A separate layer that inspects inputs and outputs and blocks what falls outside policy — usually operated independently of the model’s own training."
     },
     "firstSeen": "2026-09-01",
-    "count": 48,
+    "count": 49,
     "plain": {
       "ko": "AI가 위험한 요청에 응하거나 부적절한 답을 내놓지 못하도록 두는 안전장치입니다."
     }
@@ -163,7 +163,7 @@ SAB.glossary = [
       "en": "A term for the most advanced large-scale AI models at the current state of the art. Because their capabilities are broad, regulators treat them as a separate category subject to extra review, on the view that they carry national-security-relevant risks such as cyberattack or weapons development."
     },
     "firstSeen": "2026-09-03",
-    "count": 85,
+    "count": 87,
     "plain": {
       "ko": "현재 가장 앞선 수준의 성능을 가진 AI를 가리키는 말입니다."
     }
@@ -261,7 +261,7 @@ SAB.glossary = [
       "ko": "새 기술을 본격 도입하기 전에 작은 범위에서 실제로 작동하는지 시험해 보는 단계다. 성공해도 전사 확산으로 이어지지 않고 시범사업에 머무는 경우가 많아, 이 지점에 갇히는 현상을 '파일럿의 벽'이라 부른다."
     },
     "firstSeen": "2026-09-06",
-    "count": 17,
+    "count": 18,
     "plain": {
       "ko": "새 기술을 본격적으로 도입하기 전에 작은 규모로 가능한지 시험하는 단계입니다."
     }
@@ -303,7 +303,7 @@ SAB.glossary = [
       "ko": "AI가 사람의 개입 없이 스스로 자신의 성능을 높이고, 그렇게 개선된 능력으로 다시 자신을 개선하는 과정을 뜻한다. 한 번 시작되면 개선 속도가 점점 빨라질 수 있어 통제 시점을 놓칠 위험이 안전 논의의 핵심 쟁점으로 꼽힌다."
     },
     "firstSeen": "2026-09-08",
-    "count": 17,
+    "count": 18,
     "plain": {
       "ko": "AI가 자신의 성능을 높이고, 개선된 능력으로 다시 자신을 개선하는 과정입니다."
     }
@@ -684,7 +684,7 @@ SAB.glossary = [
       "ko": "거의 모든 면에서 사람보다 훨씬 똑똑한 AI를 가리키는 말이다."
     },
     "firstSeen": "2026-09-30",
-    "count": 5
+    "count": 6
   },
   {
     "id": "world-model",
@@ -782,7 +782,7 @@ SAB.glossary = [
       "ko": "허락받고 해커처럼 시스템을 공격해 보며 보안 약점을 미리 찾는 점검이다."
     },
     "firstSeen": "2026-10-04",
-    "count": 6
+    "count": 7
   },
   {
     "id": "core-network",
@@ -1118,7 +1118,7 @@ SAB.glossary = [
       "ko": "말을 글자로 바꾸지 않고 소리 그대로 듣고 소리로 답하는 AI다."
     },
     "firstSeen": "2026-10-24",
-    "count": 1
+    "count": 2
   },
   {
     "id": "cmmc",
@@ -1412,7 +1412,7 @@ SAB.glossary = [
       "ko": "AI를 만들고 돌리는 컴퓨터와 전력 설비를 공장처럼 대규모로 모아 둔 시설."
     },
     "firstSeen": "2026-11-07",
-    "count": 3
+    "count": 4
   },
   {
     "id": "export-control",
@@ -1468,7 +1468,7 @@ SAB.glossary = [
       "ko": "AI가 회사 자료를 알고 일하도록 연결하고, 비용과 모델 교체를 관리하는 운영 도구 묶음."
     },
     "firstSeen": "2026-11-10",
-    "count": 1
+    "count": 3
   },
   {
     "id": "label-noise",
@@ -1636,7 +1636,7 @@ SAB.glossary = [
       "ko": "AI로 실제 사람이 하지 않은 말이나 행동을 진짜처럼 꾸며 만든 영상이나 사진이다."
     },
     "firstSeen": "2026-11-18",
-    "count": 4
+    "count": 5
   },
   {
     "id": "hyperparameter",
@@ -1790,6 +1790,20 @@ SAB.glossary = [
       "ko": "암세포를 알아보게 고친 내 면역세포를 다시 넣어 암을 공격하게 하는 치료법이다."
     },
     "firstSeen": "2026-12-02",
+    "count": 1
+  },
+  {
+    "id": "jailbreak",
+    "term": {
+      "ko": "탈옥(제일브레이크)"
+    },
+    "definition": {
+      "ko": "AI 모델에 특이한 방식으로 질문해 개발사가 걸어 둔 안전장치를 우회하는 수법이다. 탈옥이 성공하면 원래 차단돼야 할 위험한 답변이 나올 수 있다. 수법마다 풀어 주는 위험의 범위와 재현 난이도가 크게 다르다."
+    },
+    "plain": {
+      "ko": "AI가 거절하도록 막아 둔 답을 교묘한 질문으로 억지로 받아 내는 수법이다."
+    },
+    "firstSeen": "2026-12-03",
     "count": 1
   }
 ];
