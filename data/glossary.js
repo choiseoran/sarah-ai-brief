@@ -19,7 +19,7 @@ SAB.glossary = [
       "en": "A program that calls tools, reads the results, and decides its next step without a human directing each move — unlike a chatbot, which answers once per question."
     },
     "firstSeen": "2026-09-01",
-    "count": 256,
+    "count": 260,
     "plain": {
       "ko": "목표를 주면 필요한 도구를 쓰며 여러 단계의 일을 수행하는 AI입니다."
     }
@@ -67,7 +67,7 @@ SAB.glossary = [
       "en": "A fixed problem set used to measure model capability. Scores inflate once the questions leak into training data, which is pushing the field toward held-out, private sets."
     },
     "firstSeen": "2026-09-01",
-    "count": 38,
+    "count": 39,
     "plain": {
       "ko": "정해진 문제로 AI의 실력을 비교하는 시험입니다."
     }
@@ -83,7 +83,7 @@ SAB.glossary = [
       "en": "The field — and the property — of getting a model to act in line with human intent and values. Treated as a separate problem from raw capability."
     },
     "firstSeen": "2026-09-01",
-    "count": 32,
+    "count": 33,
     "plain": {
       "ko": "AI가 사람의 의도와 가치에 맞게 행동하도록 만드는 일입니다."
     }
@@ -115,7 +115,7 @@ SAB.glossary = [
       "en": "A separate layer that inspects inputs and outputs and blocks what falls outside policy — usually operated independently of the model’s own training."
     },
     "firstSeen": "2026-09-01",
-    "count": 49,
+    "count": 50,
     "plain": {
       "ko": "AI가 위험한 요청에 응하거나 부적절한 답을 내놓지 못하도록 두는 안전장치입니다."
     }
@@ -698,7 +698,7 @@ SAB.glossary = [
       "ko": "현실 세계가 어떻게 움직일지 흉내 내어 미리 보여 주는 AI다."
     },
     "firstSeen": "2026-09-30",
-    "count": 7
+    "count": 8
   },
   {
     "id": "dna-synthesis-screening",
@@ -950,7 +950,7 @@ SAB.glossary = [
       "ko": "파일을 누가 만들었고 나중에 바뀌지 않았는지 확인해 주는 전자 도장이다."
     },
     "firstSeen": "2026-10-18",
-    "count": 4
+    "count": 5
   },
   {
     "id": "operational-technology",
@@ -1006,7 +1006,7 @@ SAB.glossary = [
       "ko": "여러 AI에게 일을 나눠 주고 순서를 정하는 지휘 역할의 프로그램."
     },
     "firstSeen": "2026-10-20",
-    "count": 5
+    "count": 6
   },
   {
     "id": "neocloud",
@@ -1538,7 +1538,7 @@ SAB.glossary = [
       "ko": "AI 도구가 바깥 데이터나 서비스에 붙을 때 쓰는 공통 연결 규칙이다."
     },
     "firstSeen": "2026-11-13",
-    "count": 4
+    "count": 5
   },
   {
     "id": "responsible-scaling-policy",
@@ -1748,7 +1748,7 @@ SAB.glossary = [
       "ko": "로봇 같은 기계에 들어가 현실에서 직접 몸을 움직이는 인공지능."
     },
     "firstSeen": "2026-11-28",
-    "count": 3
+    "count": 4
   },
   {
     "id": "post-quantum-cryptography",
@@ -1762,7 +1762,7 @@ SAB.glossary = [
       "ko": "미래의 양자컴퓨터로도 풀기 어렵게 만든 새로운 암호 방식이다."
     },
     "firstSeen": "2026-11-29",
-    "count": 3
+    "count": 4
   },
   {
     "id": "riemann-hypothesis",
@@ -1776,7 +1776,7 @@ SAB.glossary = [
       "ko": "소수가 어떤 규칙으로 흩어져 있는지에 관한, 오랫동안 풀리지 않은 수학 문제다."
     },
     "firstSeen": "2026-12-01",
-    "count": 1
+    "count": 2
   },
   {
     "id": "car-t-therapy",
@@ -1804,6 +1804,20 @@ SAB.glossary = [
       "ko": "AI가 거절하도록 막아 둔 답을 교묘한 질문으로 억지로 받아 내는 수법이다."
     },
     "firstSeen": "2026-12-03",
+    "count": 1
+  },
+  {
+    "id": "business-logic-vulnerability",
+    "term": {
+      "ko": "비즈니스 로직 취약점"
+    },
+    "definition": {
+      "ko": "프로그램의 문법이나 기능은 정상이지만 업무 규칙을 지키는 방식에 빈틈이 있어 생기는 보안 결함이다. 예를 들어 승인된 금액을 다른 사람이 고쳐도 다시 승인을 받지 않게 되어 있으면 돈이 잘못 나갈 수 있다. 일반 기능 테스트는 통과하기 때문에 찾기 어렵다."
+    },
+    "plain": {
+      "ko": "기능은 멀쩡하지만 업무 규칙을 지키는 과정에 빈틈이 있어 악용될 수 있는 결함."
+    },
+    "firstSeen": "2026-12-04",
     "count": 1
   }
 ];
