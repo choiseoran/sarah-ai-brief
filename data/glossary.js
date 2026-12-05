@@ -19,7 +19,7 @@ SAB.glossary = [
       "en": "A program that calls tools, reads the results, and decides its next step without a human directing each move — unlike a chatbot, which answers once per question."
     },
     "firstSeen": "2026-09-01",
-    "count": 262,
+    "count": 263,
     "plain": {
       "ko": "목표를 주면 필요한 도구를 쓰며 여러 단계의 일을 수행하는 AI입니다."
     }
@@ -83,7 +83,7 @@ SAB.glossary = [
       "en": "The field — and the property — of getting a model to act in line with human intent and values. Treated as a separate problem from raw capability."
     },
     "firstSeen": "2026-09-01",
-    "count": 33,
+    "count": 34,
     "plain": {
       "ko": "AI가 사람의 의도와 가치에 맞게 행동하도록 만드는 일입니다."
     }
@@ -115,7 +115,7 @@ SAB.glossary = [
       "en": "A separate layer that inspects inputs and outputs and blocks what falls outside policy — usually operated independently of the model’s own training."
     },
     "firstSeen": "2026-09-01",
-    "count": 50,
+    "count": 51,
     "plain": {
       "ko": "AI가 위험한 요청에 응하거나 부적절한 답을 내놓지 못하도록 두는 안전장치입니다."
     }
@@ -163,7 +163,7 @@ SAB.glossary = [
       "en": "A term for the most advanced large-scale AI models at the current state of the art. Because their capabilities are broad, regulators treat them as a separate category subject to extra review, on the view that they carry national-security-relevant risks such as cyberattack or weapons development."
     },
     "firstSeen": "2026-09-03",
-    "count": 88,
+    "count": 89,
     "plain": {
       "ko": "현재 가장 앞선 수준의 성능을 가진 AI를 가리키는 말입니다."
     }
@@ -698,7 +698,7 @@ SAB.glossary = [
       "ko": "현실 세계가 어떻게 움직일지 흉내 내어 미리 보여 주는 AI다."
     },
     "firstSeen": "2026-09-30",
-    "count": 8
+    "count": 9
   },
   {
     "id": "dna-synthesis-screening",
@@ -992,7 +992,7 @@ SAB.glossary = [
       "ko": "한 분야의 개념과 그 관계를 정리해 둔 지도로, 컴퓨터가 흩어진 정보를 연결해 읽게 해 준다."
     },
     "firstSeen": "2026-10-19",
-    "count": 6
+    "count": 7
   },
   {
     "id": "orchestrator",
@@ -1272,7 +1272,7 @@ SAB.glossary = [
       "ko": "회사 업무 전반에 AI를 들여 일하는 방식을 바꾸는 일이다."
     },
     "firstSeen": "2026-11-01",
-    "count": 10
+    "count": 11
   },
   {
     "id": "credit-default-swap",
@@ -1538,7 +1538,7 @@ SAB.glossary = [
       "ko": "AI 도구가 바깥 데이터나 서비스에 붙을 때 쓰는 공통 연결 규칙이다."
     },
     "firstSeen": "2026-11-13",
-    "count": 5
+    "count": 6
   },
   {
     "id": "responsible-scaling-policy",
@@ -1636,7 +1636,7 @@ SAB.glossary = [
       "ko": "AI로 실제 사람이 하지 않은 말이나 행동을 진짜처럼 꾸며 만든 영상이나 사진이다."
     },
     "firstSeen": "2026-11-18",
-    "count": 5
+    "count": 6
   },
   {
     "id": "hyperparameter",
@@ -1748,7 +1748,7 @@ SAB.glossary = [
       "ko": "로봇 같은 기계에 들어가 현실에서 직접 몸을 움직이는 인공지능."
     },
     "firstSeen": "2026-11-28",
-    "count": 4
+    "count": 5
   },
   {
     "id": "post-quantum-cryptography",
@@ -1762,7 +1762,7 @@ SAB.glossary = [
       "ko": "미래의 양자컴퓨터로도 풀기 어렵게 만든 새로운 암호 방식이다."
     },
     "firstSeen": "2026-11-29",
-    "count": 4
+    "count": 6
   },
   {
     "id": "riemann-hypothesis",
