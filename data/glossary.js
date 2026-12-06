@@ -19,7 +19,7 @@ SAB.glossary = [
       "en": "A program that calls tools, reads the results, and decides its next step without a human directing each move — unlike a chatbot, which answers once per question."
     },
     "firstSeen": "2026-09-01",
-    "count": 263,
+    "count": 264,
     "plain": {
       "ko": "목표를 주면 필요한 도구를 쓰며 여러 단계의 일을 수행하는 AI입니다."
     }
@@ -415,7 +415,7 @@ SAB.glossary = [
       "ko": "제조업의 설계·생산·품질 관리 등 공정 전반에 AI를 적용해 산업 구조를 바꾸는 것을 말한다. 산업통상부가 Manufacturing AI Transformation의 약자로 M.AX라 부르며, 산업단지 단위로 실증 사업을 지정해 추진하고 있다."
     },
     "firstSeen": "2026-09-13",
-    "count": 4,
+    "count": 5,
     "plain": {
       "ko": "설계부터 생산과 품질 관리까지 제조 과정 전반에 AI를 적용하는 변화입니다."
     }
@@ -978,7 +978,7 @@ SAB.glossary = [
       "ko": "돈을 벌면서도 사회에 이로운 목표를 함께 지키겠다고 법적으로 약속한 회사다."
     },
     "firstSeen": "2026-10-19",
-    "count": 7
+    "count": 8
   },
   {
     "id": "ontology",
@@ -1636,7 +1636,7 @@ SAB.glossary = [
       "ko": "AI로 실제 사람이 하지 않은 말이나 행동을 진짜처럼 꾸며 만든 영상이나 사진이다."
     },
     "firstSeen": "2026-11-18",
-    "count": 6
+    "count": 7
   },
   {
     "id": "hyperparameter",
@@ -1748,7 +1748,7 @@ SAB.glossary = [
       "ko": "로봇 같은 기계에 들어가 현실에서 직접 몸을 움직이는 인공지능."
     },
     "firstSeen": "2026-11-28",
-    "count": 5
+    "count": 6
   },
   {
     "id": "post-quantum-cryptography",
@@ -1832,6 +1832,34 @@ SAB.glossary = [
       "ko": "사진 여러 장을 작은 점 수십만 개로 바꿔 입체 장면을 다시 만드는 방법."
     },
     "firstSeen": "2026-12-05",
+    "count": 1
+  },
+  {
+    "id": "private-placement",
+    "term": {
+      "ko": "사모 배정"
+    },
+    "definition": {
+      "ko": "주식을 일반 투자자에게 공개적으로 팔지 않고 미리 정한 소수의 투자자에게만 파는 방식이다. 공개 모집보다 절차가 간단하며, 이번처럼 전략적 협력사에게 지분을 넘길 때 자주 쓰인다."
+    },
+    "plain": {
+      "ko": "주식을 일반에 공개하지 않고 정해진 몇몇 투자자에게만 파는 것."
+    },
+    "firstSeen": "2026-12-07",
+    "count": 1
+  },
+  {
+    "id": "govtech",
+    "term": {
+      "ko": "거브테크(GovTech)"
+    },
+    "definition": {
+      "ko": "정부(Government)와 기술(Technology)을 합친 말로, 디지털 기술을 써서 행정 업무와 공공서비스를 개선하는 일을 가리킨다. 세계은행은 각국 정부가 이런 기술을 얼마나 잘 갖추고 쓰는지를 성숙도 평가로 매긴다."
+    },
+    "plain": {
+      "ko": "정부가 디지털 기술로 행정과 공공서비스를 더 낫게 만드는 일."
+    },
+    "firstSeen": "2026-12-07",
     "count": 1
   }
 ];
