@@ -19,7 +19,7 @@ SAB.glossary = [
       "en": "A program that calls tools, reads the results, and decides its next step without a human directing each move — unlike a chatbot, which answers once per question."
     },
     "firstSeen": "2026-09-01",
-    "count": 264,
+    "count": 267,
     "plain": {
       "ko": "목표를 주면 필요한 도구를 쓰며 여러 단계의 일을 수행하는 AI입니다."
     }
@@ -35,7 +35,7 @@ SAB.glossary = [
       "en": "The unit a model chops text into — roughly three-quarters of an English word. API pricing and length limits are both counted in tokens."
     },
     "firstSeen": "2026-09-01",
-    "count": 35,
+    "count": 36,
     "plain": {
       "ko": "AI가 글을 읽고 만들 때 나눠 처리하는 작은 글 조각입니다."
     }
@@ -83,7 +83,7 @@ SAB.glossary = [
       "en": "The field — and the property — of getting a model to act in line with human intent and values. Treated as a separate problem from raw capability."
     },
     "firstSeen": "2026-09-01",
-    "count": 34,
+    "count": 35,
     "plain": {
       "ko": "AI가 사람의 의도와 가치에 맞게 행동하도록 만드는 일입니다."
     }
@@ -115,7 +115,7 @@ SAB.glossary = [
       "en": "A separate layer that inspects inputs and outputs and blocks what falls outside policy — usually operated independently of the model’s own training."
     },
     "firstSeen": "2026-09-01",
-    "count": 51,
+    "count": 52,
     "plain": {
       "ko": "AI가 위험한 요청에 응하거나 부적절한 답을 내놓지 못하도록 두는 안전장치입니다."
     }
@@ -303,7 +303,7 @@ SAB.glossary = [
       "ko": "AI가 사람의 개입 없이 스스로 자신의 성능을 높이고, 그렇게 개선된 능력으로 다시 자신을 개선하는 과정을 뜻한다. 한 번 시작되면 개선 속도가 점점 빨라질 수 있어 통제 시점을 놓칠 위험이 안전 논의의 핵심 쟁점으로 꼽힌다."
     },
     "firstSeen": "2026-09-08",
-    "count": 18,
+    "count": 19,
     "plain": {
       "ko": "AI가 자신의 성능을 높이고, 개선된 능력으로 다시 자신을 개선하는 과정입니다."
     }
@@ -471,7 +471,7 @@ SAB.glossary = [
       "ko": "AI 가 대량으로 생성해 인터넷에 뿌리는 저품질 콘텐츠를 가리키는 속어다. 사람이 검토하지 않고 자동으로 만들어져 정보 가치가 낮고 양만 많다는 뜻에서 '찌꺼기'라는 이름이 붙었다. 검색 결과, 소셜미디어, 이메일을 채워 진짜 정보를 찾기 어렵게 만드는 문제로 지적된다."
     },
     "firstSeen": "2026-09-15",
-    "count": 14,
+    "count": 16,
     "plain": {
       "ko": "AI로 대량 생산한, 정보 가치가 낮은 글이나 이미지 같은 콘텐츠를 뜻합니다."
     }
@@ -1006,7 +1006,7 @@ SAB.glossary = [
       "ko": "여러 AI에게 일을 나눠 주고 순서를 정하는 지휘 역할의 프로그램."
     },
     "firstSeen": "2026-10-20",
-    "count": 6
+    "count": 7
   },
   {
     "id": "neocloud",
@@ -1538,7 +1538,7 @@ SAB.glossary = [
       "ko": "AI 도구가 바깥 데이터나 서비스에 붙을 때 쓰는 공통 연결 규칙이다."
     },
     "firstSeen": "2026-11-13",
-    "count": 6
+    "count": 7
   },
   {
     "id": "responsible-scaling-policy",
@@ -1678,7 +1678,7 @@ SAB.glossary = [
       "ko": "화난 이용자들이 한꺼번에 나쁜 평점을 남겨 항의하는 일."
     },
     "firstSeen": "2026-11-23",
-    "count": 1
+    "count": 2
   },
   {
     "id": "pull-request",
@@ -1762,7 +1762,7 @@ SAB.glossary = [
       "ko": "미래의 양자컴퓨터로도 풀기 어렵게 만든 새로운 암호 방식이다."
     },
     "firstSeen": "2026-11-29",
-    "count": 6
+    "count": 7
   },
   {
     "id": "riemann-hypothesis",
@@ -1860,6 +1860,20 @@ SAB.glossary = [
       "ko": "정부가 디지털 기술로 행정과 공공서비스를 더 낫게 만드는 일."
     },
     "firstSeen": "2026-12-07",
+    "count": 1
+  },
+  {
+    "id": "lattice-based-cryptography",
+    "term": {
+      "ko": "격자 기반 암호"
+    },
+    "definition": {
+      "ko": "점들이 규칙적으로 늘어선 다차원 격자에서 특정 점을 찾는 문제가 매우 어렵다는 성질을 이용한 암호 방식이다. 양자컴퓨터로도 풀기 어렵다고 여겨져 차세대 암호의 핵심 후보로 쓰인다."
+    },
+    "plain": {
+      "ko": "양자컴퓨터로도 풀기 어려운 수학 문제에 기대어 정보를 지키는 최신 암호 방식."
+    },
+    "firstSeen": "2026-12-08",
     "count": 1
   }
 ];
