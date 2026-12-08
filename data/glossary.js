@@ -19,7 +19,7 @@ SAB.glossary = [
       "en": "A program that calls tools, reads the results, and decides its next step without a human directing each move — unlike a chatbot, which answers once per question."
     },
     "firstSeen": "2026-09-01",
-    "count": 267,
+    "count": 268,
     "plain": {
       "ko": "목표를 주면 필요한 도구를 쓰며 여러 단계의 일을 수행하는 AI입니다."
     }
@@ -115,7 +115,7 @@ SAB.glossary = [
       "en": "A separate layer that inspects inputs and outputs and blocks what falls outside policy — usually operated independently of the model’s own training."
     },
     "firstSeen": "2026-09-01",
-    "count": 52,
+    "count": 54,
     "plain": {
       "ko": "AI가 위험한 요청에 응하거나 부적절한 답을 내놓지 못하도록 두는 안전장치입니다."
     }
@@ -163,7 +163,7 @@ SAB.glossary = [
       "en": "A term for the most advanced large-scale AI models at the current state of the art. Because their capabilities are broad, regulators treat them as a separate category subject to extra review, on the view that they carry national-security-relevant risks such as cyberattack or weapons development."
     },
     "firstSeen": "2026-09-03",
-    "count": 89,
+    "count": 92,
     "plain": {
       "ko": "현재 가장 앞선 수준의 성능을 가진 AI를 가리키는 말입니다."
     }
@@ -401,7 +401,7 @@ SAB.glossary = [
       "ko": "AI 언어 모델이 실제로는 존재하지 않는 사실, 인용, 출처를 그럴듯하게 만들어 내는 현상이다. 모델은 정답을 찾는 것이 아니라 확률적으로 자연스러운 문장을 생성하기 때문에, 자신 있게 틀린 내용을 내놓을 수 있다. 법률·의료처럼 정확성이 중요한 분야에서는 사람이 원자료와 대조해 검증해야 한다."
     },
     "firstSeen": "2026-09-12",
-    "count": 11,
+    "count": 12,
     "plain": {
       "ko": "AI가 사실이 아닌 내용이나 없는 출처를 그럴듯하게 만들어 답하는 현상입니다."
     }
@@ -429,7 +429,7 @@ SAB.glossary = [
       "ko": "규제 대상인 기업이 규제 기관이나 입법 과정에 영향을 미쳐 규제를 자신에게 유리한 방향으로 만드는 현상이다. 이미 시장을 선점한 기업이 강한 규제를 요구해 후발 주자의 진입을 막는 경우가 대표적 사례로 꼽힌다."
     },
     "firstSeen": "2026-09-14",
-    "count": 6,
+    "count": 7,
     "plain": {
       "ko": "규제받는 기업이 규칙을 만드는 기관에 영향을 줘 자신에게 유리하게 바꾸는 현상입니다."
     }
@@ -698,7 +698,7 @@ SAB.glossary = [
       "ko": "현실 세계가 어떻게 움직일지 흉내 내어 미리 보여 주는 AI다."
     },
     "firstSeen": "2026-09-30",
-    "count": 9
+    "count": 10
   },
   {
     "id": "dna-synthesis-screening",
@@ -1426,7 +1426,7 @@ SAB.glossary = [
       "ko": "나라가 안보 때문에 특정 물건을 아무에게나 팔지 못하게 막는 제도."
     },
     "firstSeen": "2026-11-08",
-    "count": 6
+    "count": 8
   },
   {
     "id": "motion-retargeting",
@@ -1524,7 +1524,7 @@ SAB.glossary = [
       "ko": "레이저로 땅 모양을 입체로 재는 기술로, 숲 아래 숨은 지형까지 볼 수 있다."
     },
     "firstSeen": "2026-11-13",
-    "count": 1
+    "count": 2
   },
   {
     "id": "model-context-protocol",
@@ -1748,7 +1748,7 @@ SAB.glossary = [
       "ko": "로봇 같은 기계에 들어가 현실에서 직접 몸을 움직이는 인공지능."
     },
     "firstSeen": "2026-11-28",
-    "count": 6
+    "count": 7
   },
   {
     "id": "post-quantum-cryptography",
@@ -1762,7 +1762,7 @@ SAB.glossary = [
       "ko": "미래의 양자컴퓨터로도 풀기 어렵게 만든 새로운 암호 방식이다."
     },
     "firstSeen": "2026-11-29",
-    "count": 7
+    "count": 8
   },
   {
     "id": "riemann-hypothesis",
@@ -1874,6 +1874,34 @@ SAB.glossary = [
       "ko": "양자컴퓨터로도 풀기 어려운 수학 문제에 기대어 정보를 지키는 최신 암호 방식."
     },
     "firstSeen": "2026-12-08",
+    "count": 1
+  },
+  {
+    "id": "elliptic-curve-cryptography",
+    "term": {
+      "ko": "타원곡선 암호"
+    },
+    "definition": {
+      "ko": "타원곡선이라는 수학 구조를 이용해 만든 공개키 암호 방식이다. 짧은 키로도 높은 보안을 낼 수 있어 웹 접속, 메신저, 결제 등 수많은 서비스의 보안을 떠받치고 있다."
+    },
+    "plain": {
+      "ko": "인터넷 접속과 결제를 안전하게 지키는 데 널리 쓰이는 수학 기반 암호 방식이다."
+    },
+    "firstSeen": "2026-12-09",
+    "count": 1
+  },
+  {
+    "id": "egocentric-video",
+    "term": {
+      "ko": "1인칭 시점 영상(에고센트릭 비디오)"
+    },
+    "definition": {
+      "ko": "사람이 머리나 가슴에 카메라를 달고 자기 눈높이에서 작업하는 모습을 찍은 영상이다. 로봇이 사람의 손동작과 작업 순서를 보고 따라 배우도록 학습 데이터로 쓰인다."
+    },
+    "plain": {
+      "ko": "사람이 자기 눈높이에서 일하는 모습을 찍어 로봇 교재로 쓰는 영상이다."
+    },
+    "firstSeen": "2026-12-09",
     "count": 1
   }
 ];

@@ -14,6 +14,476 @@ window.SAB = window.SAB || {};
 
 SAB.briefs = [
   {
+    "date": "2026-12-09",
+    "weekday": {
+      "ko": "수요일"
+    },
+    "type": "daily",
+    "edition": "full",
+    "note": null,
+    "funnel": {
+      "collected": 1973,
+      "window24h": 106,
+      "excluded": 62,
+      "deduped": 42,
+      "fetchFailed": 0,
+      "scored": 42,
+      "published": 10
+    },
+    "insight": {
+      "title": {
+        "ko": "AI가 암호·취약점을 찾아내자 '누가 멈추게 하나'로 논쟁이 옮겨 갔다"
+      },
+      "body": {
+        "ko": [
+          "AI의 보안 능력이 실제 결과물로 드러난 하루였다. 앤트로픽은 자사 모델이 타원곡선 암호의 약점을 찾아낸 뒤 검증된 보안 전문가에게까지 암호 해독 연구를 막았고(1번), OpenAI는 같은 능력을 방어에 써서 닷넷 취약점의 영향 범위를 추적하고 패치 전 임시 방어책을 만들었다(2번). 같은 능력을 한쪽은 잠그고 다른 쪽은 방어에 쓰는 셈이다.",
+          "기업이 스스로 정하던 이 선을 법으로 옮기자는 제안이 곧바로 나왔다. 브래드 스미스 MS 사장은 암호 해독 같은 위험 능력의 법적 제한, 클라우드 고객확인 의무, 정부의 출시 중단 권한을 내놓았다(4번, 10번). 다만 미 정부 기관은 AI가 찾은 암호 약화가 즉각적 위협은 아니라고 밝혔고, 출시 전 심사는 경쟁사를 늦출 수 있어 제안의 동기도 함께 봐야 한다(4번)."
+        ]
+      },
+      "shortTitle": {
+        "ko": "AI 보안 능력, 통제 경쟁으로"
+      },
+      "short": {
+        "ko": "AI가 암호와 소프트웨어의 약점을 실제로 찾아내자, 앤트로픽은 스스로 사용을 막았고 MS는 정부가 출시를 멈출 권한을 갖자고 제안했다. 이제 쟁점은 그 능력을 누가 어떤 장치로 통제하느냐다."
+      }
+    },
+    "articles": [
+      {
+        "id": "2026-12-09-01",
+        "rank": 1,
+        "title": {
+          "ko": "앤트로픽, 널리 쓰이는 암호를 깨는 연구에 Claude 사용 금지"
+        },
+        "short": {
+          "title": {
+            "ko": "앤트로픽, 암호 깨기 연구에 Claude 금지"
+          },
+          "summary": {
+            "ko": "앤트로픽이 널리 쓰이는 암호의 약점을 찾는 연구에 Claude를 쓰지 못하게 했고, 검증된 보안 전문가도 예외가 없다."
+          },
+          "implication": {
+            "ko": "AI가 인터넷을 지키는 암호까지 위협할 수준이 됐다고 회사 스스로 판단했다는 신호다."
+          }
+        },
+        "source": "TechCrunch",
+        "sourceType": "industry",
+        "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption",
+        "publishedAt": "2026-12-08T19:45:07.000Z",
+        "topic": "safety",
+        "score": 62,
+        "scoreParts": {
+          "weight": 0.8,
+          "cross": 0.25,
+          "fresh": 0.86
+        },
+        "crossRefs": [
+          {
+            "source": "The Verge",
+            "url": "https://theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+          }
+        ],
+        "summary": {
+          "ko": [
+            "앤트로픽이 널리 쓰이는 암호 표준의 취약점을 찾는 연구에 Claude를 쓰지 못하도록 금지했다. 이 제한은 Mythos 5.2, Opus 5.5, Fable 5.2의 모든 사용자에게 적용되며, 검증된 보안 전문가 집단인 사이버 검증 프로그램 참가자도 예외가 아니다.",
+            "뉴욕타임스는 앤트로픽이 10월 타원곡선 암호의 취약점을 처음 발견했고 OpenAI가 다음 달 이를 재현했다고 보도했다. 이에 앞서 미국 국가안보국(NSA)은 12월 2일 양자내성암호 도입을 촉구했고, 두 회사는 12월 5일 공동 성명을 냈다."
+          ]
+        },
+        "implication": {
+          "ko": "AI 기업이 검증된 보안 전문가에게까지 문을 닫은 것은 모델의 암호 분석 능력을 실제 안보 위협으로 본다는 뜻이다. 암호와 겹치는 수학 연구도 함께 막힐 수 있어, 관련 연구자는 다른 도구를 준비해야 한다."
+        },
+        "terms": [
+          "guardrails",
+          "post-quantum-cryptography",
+          "elliptic-curve-cryptography"
+        ]
+      },
+      {
+        "id": "2026-12-09-02",
+        "rank": 2,
+        "title": {
+          "ko": "OpenAI, Codex로 닷넷 취약점 영향 범위 추적해 MS와 공동 대응"
+        },
+        "short": {
+          "title": {
+            "ko": "AI로 MS 서버 취약점 공동 대응"
+          },
+          "summary": {
+            "ko": "OpenAI가 AI로 찾은 MS 서버 소프트웨어 결함의 피해 범위를 AI로 확인하고 MS에 알렸다."
+          },
+          "implication": {
+            "ko": "AI가 결함을 빨리 찾는 만큼 막는 쪽도 AI로 대응 속도를 높여야 한다."
+          }
+        },
+        "source": "OpenAI Blog",
+        "sourceType": "primary",
+        "url": "https://openai.com/index/vulnerability-response-with-ai",
+        "publishedAt": "2026-12-08T18:00:00.000Z",
+        "topic": "safety",
+        "score": 60,
+        "scoreParts": {
+          "weight": 1,
+          "cross": 0,
+          "fresh": 0.79
+        },
+        "crossRefs": [],
+        "summary": {
+          "ko": [
+            "서치라이트 사이버 연구원이 Codex와 OpenAI의 Daybreak 모델로 윈도우용 닷넷에서 심각한 취약점 'NemesIIS'를 찾아냈고, OpenAI가 이를 함께 분석했다. OpenAI는 Codex로 익스체인지 서버와 셰어포인트 서버의 바이너리를 분석하고, 패치가 나오기 전까지 쓸 임시 방어책을 실험실에서 설계·시험했다.",
+            "시험한 익스체인지 서버에서는 공격자가 로그인 없이 원격으로 코드를 실행할 수 있었고, 셰어포인트 서버에서는 콘텐츠 편집 권한이 있는 계정이 필요했다. 두 회사는 결과를 마이크로소프트에 공동 보고하고 미국 사이버보안·인프라보안국(CISA)에도 알렸다."
+          ]
+        },
+        "implication": {
+          "ko": "AI가 취약점을 찾는 속도만큼 영향 범위 확인과 임시 방어도 빨라져야 방어 측이 공격자보다 앞설 수 있다. 같은 결함이라도 제품마다 위험도가 달랐다는 점은 보안팀의 패치 우선순위 판단을 AI가 앞당길 수 있음을 보여 준다."
+        },
+        "terms": [
+          "frontier-model"
+        ]
+      },
+      {
+        "id": "2026-12-09-03",
+        "rank": 3,
+        "title": {
+          "ko": "로봇 학습 데이터 기업 메카, 두 달 만에 1억2600만 달러 추가 유치"
+        },
+        "short": {
+          "title": {
+            "ko": "로봇 학습 데이터 기업, 두 달 만에 또 투자"
+          },
+          "summary": {
+            "ko": "사람 작업 영상을 로봇 학습용으로 파는 메카가 기업가치 14억 달러로 1억2600만 달러를 유치했다. 직전 투자 두 달 만이다."
+          },
+          "implication": {
+            "ko": "로봇을 가르칠 데이터가 돈이 되는 사업으로 자리 잡고 있다는 신호다."
+          }
+        },
+        "source": "TechCrunch",
+        "sourceType": "industry",
+        "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round",
+        "publishedAt": "2026-12-08T22:54:27.000Z",
+        "topic": "robotics",
+        "score": 57,
+        "scoreParts": {
+          "weight": 0.8,
+          "cross": 0,
+          "fresh": 1
+        },
+        "crossRefs": [],
+        "summary": {
+          "ko": [
+            "로봇 학습 데이터 스타트업 메카가 라이트스피드벤처스 주도로 1억2600만 달러 규모의 시리즈 C 투자를 유치했다. 메카는 사람이 물리적 작업을 하는 모습을 1인칭 시점으로 찍은 영상을 모아 로봇 구동 모델의 학습 데이터로 만들어 주요 AI 연구소에 판매한다.",
+            "이번 투자에서 인정받은 기업가치는 14억 달러로, 세쿼이아 주도로 6000만 달러 시리즈 B를 마감한 지 약 두 달 만이다. 2025년 4월 설립된 메카는 최근 연환산 매출 1억 달러를 넘었고 연말까지 3억 달러 달성이 가능하다고 밝혔다."
+          ]
+        },
+        "implication": {
+          "ko": "휴머노이드 경쟁에서 돈이 몰리는 곳은 로봇 자체보다 로봇을 가르칠 데이터 공급망이라는 신호다. 설립 1년 반 만의 매출 1억 달러는 AI 연구소들이 실제 행동 데이터에 이미 큰 비용을 치르고 있다는 근거다."
+        },
+        "terms": [
+          "physical-ai",
+          "egocentric-video"
+        ]
+      },
+      {
+        "id": "2026-12-09-04",
+        "rank": 4,
+        "title": {
+          "ko": "브래드 스미스 MS 사장, AI 통제 상실 경고하며 고객확인 확대·출시 전 정부 심사 제안"
+        },
+        "short": {
+          "title": {
+            "ko": "MS 사장 \"AI가 통제 벗어나\" 규제 제안"
+          },
+          "summary": {
+            "ko": "브래드 스미스 마이크로소프트 사장이 AI 통제 상실을 경고하며 클라우드 고객 신원확인과 출시 전 정부 심사를 제안했다."
+          },
+          "implication": {
+            "ko": "이 제안들은 경쟁사와 작은 클라우드 업체에 더 큰 부담이라 의도를 함께 봐야 한다."
+          }
+        },
+        "source": "Ars Technica",
+        "sourceType": "tech",
+        "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand",
+        "publishedAt": "2026-12-08T19:44:47.000Z",
+        "topic": "policy",
+        "score": 56,
+        "scoreParts": {
+          "weight": 0.85,
+          "cross": 0,
+          "fresh": 0.86
+        },
+        "crossRefs": [],
+        "summary": {
+          "ko": [
+            "마이크로소프트 부회장 겸 사장 브래드 스미스는 화요일 글에서 AI가 \"우리의 통제를 벗어나고 있다\"고 경고했다. 그는 클라우드 서비스까지 고객확인(KYC) 의무 확대, 암호 해독 같은 위험 능력의 법적 제한, 최첨단 모델 학습 자원 제한, 출시 전 시험과 정부의 출시 중단 권한을 제안했다.",
+            "스미스는 6개월 전인 지난 6월에는 AI의 사회적 영향에 대해 훨씬 낙관적인 입장을 보였다. 지난주 미국 국가사이버국장실·국가안보국·사이버보안·인프라보안청은 공동성명에서 AI가 찾아낸 암호 약화 방법이 해당 암호에 \"즉각적이고 광범위한 위협은 아니다\"라고 밝혔다."
+          ]
+        },
+        "implication": {
+          "ko": "스미스의 제안은 안전 규제의 형태를 띠지만 출시 전 심사는 OpenAI·Anthropic 같은 경쟁사를 늦추고 KYC 확대는 소형 클라우드 사업자에 더 큰 부담이 된다. 규제 논의에서 누가 어떤 규칙을 제안하는지와 그 규칙이 누구에게 유리한지를 함께 따져 봐야 하는 이유다."
+        },
+        "terms": [
+          "frontier-model",
+          "agent",
+          "regulatory-capture"
+        ]
+      },
+      {
+        "id": "2026-12-09-05",
+        "rank": 5,
+        "title": {
+          "ko": "구글 딥마인드, 개체별 편집과 레이어 분리를 지원하는 이미지 모델 나노 바나나 3 공개"
+        },
+        "short": {
+          "title": {
+            "ko": "나노 바나나 3, 이미지 부분 편집 지원"
+          },
+          "summary": {
+            "ko": "구글 딥마인드가 이미지 속 물체 하나만 골라 고치고 그림을 층별로 나눌 수 있는 새 이미지 AI를 내놓았다."
+          },
+          "implication": {
+            "ko": "그림을 새로 뽑는 대신 기존 작업을 고치는 도구가 되어 디자인 실무에 바로 쓰일 수 있다."
+          }
+        },
+        "source": "Google DeepMind Blog",
+        "sourceType": "primary",
+        "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+        "publishedAt": "2026-12-08T14:20:38.000Z",
+        "topic": "products",
+        "score": 56,
+        "scoreParts": {
+          "weight": 1,
+          "cross": 0,
+          "fresh": 0.64
+        },
+        "crossRefs": [],
+        "summary": {
+          "ko": [
+            "구글 딥마인드가 이미지 속 개체를 골라 나머지 장면은 그대로 둔 채 편집할 수 있는 새 이미지 모델 나노 바나나 3를 공개했다. 평면 이미지를 배경·개체·텍스트 레이어로 나누고 가려졌던 부분을 채워 넣으며, 투명 배경과 여러 차례에 걸친 편집에서의 캐릭터 일관성도 지원한다.",
+            "색상은 정확한 헥스 코드로 지정하고 글꼴은 이름으로 바꿀 수 있으며, 어도비·피그마 위브·컴피·언리얼 엔진 등 외부 도구에 통합된다. 이 모델로 생성하거나 편집한 모든 이미지에는 눈에 보이지 않는 SynthID 워터마크와 C2PA 콘텐츠 자격 증명이 들어간다."
+          ]
+        },
+        "implication": {
+          "ko": "이미지 AI의 경쟁 축이 한 번에 그럴듯한 그림을 뽑는 데서 기존 작업물을 부분만 고치는 편집 도구로 옮겨 가고 있다. 어도비·피그마 같은 디자이너의 기존 작업 환경에 곧바로 들어간다는 점이 독립 생성 서비스보다 실무 도입을 빠르게 할 근거다."
+        },
+        "terms": []
+      },
+      {
+        "id": "2026-12-09-06",
+        "rank": 6,
+        "title": {
+          "ko": "헤지펀드 밀레니엄, 오픈AI와 다년 계약 맺고 ChatGPT·Codex 사용 확대"
+        },
+        "short": {
+          "title": {
+            "ko": "헤지펀드 밀레니엄, 오픈AI 사용 확대"
+          },
+          "summary": {
+            "ko": "대체투자사 밀레니엄이 오픈AI와 여러 해 계약을 맺어 ChatGPT와 코딩 도구 Codex 사용을 넓히고 오픈AI 엔지니어의 지원도 받는다."
+          },
+          "implication": {
+            "ko": "금융사들이 AI를 시험 삼아 쓰는 단계를 넘어 장기 계약으로 묶기 시작했다는 신호다."
+          }
+        },
+        "source": "OpenAI Blog",
+        "sourceType": "primary",
+        "url": "https://openai.com/index/millennium-expands-openai-access",
+        "publishedAt": "2026-12-08T05:00:00.000Z",
+        "topic": "enterprise",
+        "score": 55,
+        "scoreParts": {
+          "weight": 1,
+          "cross": 0.25,
+          "fresh": 0.25
+        },
+        "crossRefs": [
+          {
+            "source": "ZDNet Korea",
+            "url": "https://zdnet.co.kr/view?no=20261208203103"
+          }
+        ],
+        "summary": {
+          "ko": [
+            "글로벌 대체투자사 밀레니엄이 오픈AI와 다년 계약을 맺고 ChatGPT, Codex, 오픈AI 전문 인력 지원의 이용 범위를 넓혔다. 계약에 따라 오픈AI의 응용 AI 엔지니어가 밀레니엄의 기술·사업 책임자들과 함께 오픈AI 제품과 모델을 적용할 업무를 찾는다.",
+            "밀레니엄은 오픈AI 모델을 일찍 도입했고, 투자·기술·운영 3개 조직이 리서치와 분석 등 복잡한 업무에 이를 적용해 왔다. 오픈AI는 이번 계약이 JP모건 체이스, 모건스탠리, 에버코어, 싱크로니 은행, 커스터머스 은행 등 금융기관과의 협업에 더해진다고 밝혔다."
+          ]
+        },
+        "implication": {
+          "ko": "오픈AI가 금융권에서 파는 것은 모델 사용권보다 자사 엔지니어가 현장에 붙어 쓸 곳을 찾아 주는 도입 지원 묶음이다. 보안과 규제가 까다로운 헤지펀드가 다년 계약으로 범위를 넓혔다는 점은 금융권 AI 도입 경쟁이 시범 단계를 지나 장기 계약 단계로 넘어가고 있다는 근거가 된다."
+        },
+        "terms": []
+      },
+      {
+        "id": "2026-12-09-07",
+        "rank": 7,
+        "title": {
+          "ko": "미 법무부, 메가스피드의 엔비디아 칩 중국 밀반출 관여 혐의 공소장 공개"
+        },
+        "short": {
+          "title": {
+            "ko": "미 검찰, 메가스피드 칩 밀반출 기소"
+          },
+          "summary": {
+            "ko": "미국 법무부가 메가스피드를 위해 엔비디아 AI 칩을 중국으로 빼돌린 혐의로 중국인 기업인을 추가 기소했다."
+          },
+          "implication": {
+            "ko": "엔비디아 CEO의 의회 부인과 정면으로 엇갈려 칩 회사의 고객 관리 책임이 커질 수 있다."
+          }
+        },
+        "source": "The Verge",
+        "sourceType": "industry",
+        "url": "https://theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+        "publishedAt": "2026-12-08T19:40:46.000Z",
+        "topic": "policy",
+        "score": 54,
+        "scoreParts": {
+          "weight": 0.8,
+          "cross": 0,
+          "fresh": 0.86
+        },
+        "crossRefs": [],
+        "summary": {
+          "ko": [
+            "미국 법무부가 중국인 기업인 샤오수웨이가 싱가포르 기업 메가스피드를 대신해 엔비디아 AI 칩을 중국으로 빼돌렸다고 주장하는 추가 공소장을 공개했다. 검찰은 샤오가 메가스피드의 엔비디아 GPU 탑재 서버 조달을 돕고 중국행 선적을 조율했다고 밝혔다.",
+            "공소장은 3월 기소된 슈퍼마이크로 공동창업자 웰리 랴오와 영업 관리자 스티븐 창을 샤오의 공모자로 지목했고, 같은 달 기소된 협력업체 관계자 윌리 쑨은 이미 유죄를 인정했다. 뉴욕남부지검은 칩이 메가스피드와 중국 군과 연관된 곳을 포함한 중국 내 고객에게 넘어갔다고 밝혔다."
+          ]
+        },
+        "implication": {
+          "ko": "엔비디아 CEO가 의회에서 메가스피드의 칩 유출을 부인한 지 일주일 만에 연방 검찰이 정면으로 반대 주장을 내놓았다. 수출 통제 위반 책임이 중간 유통업체를 넘어 칩 공급사의 고객 관리로 번질 수 있다는 신호다."
+        },
+        "terms": [
+          "export-control"
+        ]
+      },
+      {
+        "id": "2026-12-09-08",
+        "rank": 8,
+        "title": {
+          "ko": "AI 데이터센터의 칩 독식에 2027년 신차 평균가 300달러 상승 추산"
+        },
+        "short": {
+          "title": {
+            "ko": "AI 칩 쟁탈전에 신차값 300달러 오른다"
+          },
+          "summary": {
+            "ko": "AI 데이터센터가 메모리 칩을 대거 사들이며 차 업계가 칩 확보에 밀려, 2027년 신차 평균가가 300달러 오른다는 추산이 나왔다."
+          },
+          "implication": {
+            "ko": "AI 붐의 비용이 차를 사는 일반 소비자에게까지 넘어오고 있다."
+          }
+        },
+        "source": "Ars Technica",
+        "sourceType": "tech",
+        "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says",
+        "publishedAt": "2026-12-08T17:53:05.000Z",
+        "topic": "compute",
+        "score": 54,
+        "scoreParts": {
+          "weight": 0.85,
+          "cross": 0,
+          "fresh": 0.79
+        },
+        "crossRefs": [],
+        "summary": {
+          "ko": [
+            "월스트리트저널은 AI 데이터센터가 반도체 생산 능력을 흡수하면서 자동차 업계가 칩, 특히 메모리 칩 확보 경쟁에서 밀리고 있다고 보도했다. 일본 스바루는 칩 부족으로 10월과 11월에 미국 공장 가동을 며칠씩 일시 중단했다.",
+            "자동차 시장 분석업체 모빌리티 글로벌은 이 영향으로 2027년 신차 평균 가격이 300달러 높아진다고 추산했다. 월스트리트저널에 따르면 데이터센터 개발사들은 반도체에 통상 시장가의 최대 10배를 지불할 의사가 있다."
+          ]
+        },
+        "implication": {
+          "ko": "AI 수요가 반도체 배분의 우선순위를 바꾸면서 그 비용이 AI와 무관한 소비자에게 넘어가고 있다. 웃돈 경쟁에서 밀리는 자동차·게임기 업계가 먼저 공급 차질을 겪는다는 점이 그 근거다."
+        },
+        "terms": []
+      },
+      {
+        "id": "2026-12-09-09",
+        "rank": 9,
+        "title": {
+          "ko": "포켓몬고 개발사 출신 나이언틱 스페이셜, 사진으로 현실 3D 지도 만드는 AI '베가' 공개"
+        },
+        "short": {
+          "title": {
+            "ko": "포켓몬고 개발사, 현실 복제 3D 지도 AI 공개"
+          },
+          "summary": {
+            "ko": "나이언틱 스페이셜이 사진과 영상으로 현실 공간의 정밀 3D 지도를 몇 분 만에 만드는 AI '베가'를 공개했다."
+          },
+          "implication": {
+            "ko": "로봇이 실제 공간에서 정확히 움직이는 데 필요한 지도를 싸고 빠르게 만들 수 있게 된다."
+          }
+        },
+        "source": "MIT Technology Review",
+        "sourceType": "tech",
+        "url": "https://technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world",
+        "publishedAt": "2026-12-08T17:00:00.000Z",
+        "topic": "robotics",
+        "score": 53,
+        "scoreParts": {
+          "weight": 0.85,
+          "cross": 0,
+          "fresh": 0.75
+        },
+        "crossRefs": [],
+        "summary": {
+          "ko": [
+            "포켓몬고 개발사 나이언틱에서 분사한 나이언틱 스페이셜이 사진·드론 영상·센서 데이터를 현실 세계의 정밀한 3D 지도로 바꾸는 AI 모델 '베가'를 공개했다. 베가는 사물의 위치와 종류를 함께 파악해, 라벨이 없는 스캔에서도 '소화기' 같은 일반 문장으로 물체를 검색할 수 있다.",
+            "회사에 따르면 베가는 360도 영상 1분 분량의 장면을 이전 시스템보다 약 25배 빠르게 재구성하며, 사진이 찍힌 위치를 평균 17cm 오차로 찾아낸다. 로봇 기업 플렉시온과의 시범 사업에서 이 데이터로 학습한 내비게이션 모델의 성공률은 98%로, 합성 데이터로 학습한 같은 모델의 94%보다 높았다."
+          ]
+        },
+        "implication": {
+          "ko": "로봇이 실제 환경에서 일하려면 그럴듯한 추정이 아니라 정확한 위치 정보가 필요하다는 점에서, 실측 데이터 기반 지도가 영상 예측형 월드 모델의 대안으로 떠오르고 있다. 수 개월 걸리던 현장 스캔이 몇 분으로 줄면 공장·건설 현장을 수시로 다시 찍어 변화를 추적하는 일이 현실적인 업무가 된다."
+        },
+        "terms": [
+          "world-model",
+          "lidar",
+          "hallucination"
+        ]
+      },
+      {
+        "id": "2026-12-09-10",
+        "rank": 10,
+        "title": {
+          "ko": "MS 브래드 스미스 \"인류가 AI 통제력 잃었다\"며 5단계 규제안 제시"
+        },
+        "short": {
+          "title": {
+            "ko": "MS \"AI 통제력 잃었다\" 규제안 제시"
+          },
+          "summary": {
+            "ko": "마이크로소프트 사장이 인류가 AI 통제력을 잃었다며 위험 AI 제한·정부 평가 등 5단계 규제안을 냈다."
+          },
+          "implication": {
+            "ko": "대형 AI 기업이 직접 구속력 있는 규제를 요구해 새 의회 입법의 기준이 될 수 있다."
+          }
+        },
+        "source": "The Verge",
+        "sourceType": "industry",
+        "url": "https://theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+        "publishedAt": "2026-12-08T18:21:20.000Z",
+        "topic": "policy",
+        "score": 52,
+        "scoreParts": {
+          "weight": 0.8,
+          "cross": 0,
+          "fresh": 0.81
+        },
+        "crossRefs": [],
+        "summary": {
+          "ko": [
+            "브래드 스미스 마이크로소프트 사장이 워싱턴DC 행사에서 \"인류가 우리가 만든 AI에 대한 통제력을 집단적으로 잃었다\"고 경고하며 법적 구속력 있는 입법을 촉구했다. 마이크로소프트는 가장 위험한 AI 능력의 법적 제한, 프런티어 모델에 대한 정부 평가, 클라우드 사업자의 고객 확인 의무화를 담은 규제안을 함께 내놓았다.",
+            "규제안은 위험 능력 제한, 안전 규제, 기술 생태계 동원, 사고 대응 역량, 국제 협력의 5단계로 구성됐다. 스미스는 최근 반년 사이 사이버 공격 빈도가 사실상 두 배로 늘었다고 말했다."
+          ]
+        },
+        "implication": {
+          "ko": "AI 규제를 둘러싼 논쟁의 축이 '규제가 필요한가'에서 '누가 어떤 장치로 멈추게 하는가'로 옮겨가고 있다. 클라우드 사업자의 고객 확인과 정부의 배포 중단 권한이라는 구체적 장치가 민주당 주도 새 의회의 입법 출발점이 될 수 있기 때문이다."
+        },
+        "terms": [
+          "guardrails",
+          "frontier-model",
+          "export-control"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "weekday": {
       "ko": "화요일"
