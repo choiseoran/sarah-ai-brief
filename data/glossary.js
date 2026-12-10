@@ -19,7 +19,7 @@ SAB.glossary = [
       "en": "A program that calls tools, reads the results, and decides its next step without a human directing each move — unlike a chatbot, which answers once per question."
     },
     "firstSeen": "2026-09-01",
-    "count": 268,
+    "count": 270,
     "plain": {
       "ko": "목표를 주면 필요한 도구를 쓰며 여러 단계의 일을 수행하는 AI입니다."
     }
@@ -67,7 +67,7 @@ SAB.glossary = [
       "en": "A fixed problem set used to measure model capability. Scores inflate once the questions leak into training data, which is pushing the field toward held-out, private sets."
     },
     "firstSeen": "2026-09-01",
-    "count": 39,
+    "count": 41,
     "plain": {
       "ko": "정해진 문제로 AI의 실력을 비교하는 시험입니다."
     }
@@ -115,7 +115,7 @@ SAB.glossary = [
       "en": "A separate layer that inspects inputs and outputs and blocks what falls outside policy — usually operated independently of the model’s own training."
     },
     "firstSeen": "2026-09-01",
-    "count": 54,
+    "count": 55,
     "plain": {
       "ko": "AI가 위험한 요청에 응하거나 부적절한 답을 내놓지 못하도록 두는 안전장치입니다."
     }
@@ -401,7 +401,7 @@ SAB.glossary = [
       "ko": "AI 언어 모델이 실제로는 존재하지 않는 사실, 인용, 출처를 그럴듯하게 만들어 내는 현상이다. 모델은 정답을 찾는 것이 아니라 확률적으로 자연스러운 문장을 생성하기 때문에, 자신 있게 틀린 내용을 내놓을 수 있다. 법률·의료처럼 정확성이 중요한 분야에서는 사람이 원자료와 대조해 검증해야 한다."
     },
     "firstSeen": "2026-09-12",
-    "count": 12,
+    "count": 13,
     "plain": {
       "ko": "AI가 사실이 아닌 내용이나 없는 출처를 그럴듯하게 만들어 답하는 현상입니다."
     }
@@ -1426,7 +1426,7 @@ SAB.glossary = [
       "ko": "나라가 안보 때문에 특정 물건을 아무에게나 팔지 못하게 막는 제도."
     },
     "firstSeen": "2026-11-08",
-    "count": 8
+    "count": 9
   },
   {
     "id": "motion-retargeting",
@@ -1902,6 +1902,34 @@ SAB.glossary = [
       "ko": "사람이 자기 눈높이에서 일하는 모습을 찍어 로봇 교재로 쓰는 영상이다."
     },
     "firstSeen": "2026-12-09",
+    "count": 1
+  },
+  {
+    "id": "oblivious-http",
+    "term": {
+      "ko": "오블리비어스 HTTP(OHTTP)"
+    },
+    "definition": {
+      "ko": "사용자의 요청을 제3자 중계 서버를 거쳐 서비스 회사로 보내는 인터넷 표준 통신 방식이다. 중계 서버는 사용자의 인터넷 주소는 알지만 요청 내용은 암호화돼 볼 수 없고, 서비스 회사는 내용은 보지만 누가 보냈는지 알 수 없다. 이렇게 신원과 내용을 서로 다른 곳에 나눠 한 곳이 둘을 함께 쥐지 못하게 한다."
+    },
+    "plain": {
+      "ko": "누가 보냈는지와 무엇을 보냈는지를 서로 다른 회사가 나눠 알게 하는 통신 방식이다."
+    },
+    "firstSeen": "2026-12-11",
+    "count": 1
+  },
+  {
+    "id": "word-error-rate",
+    "term": {
+      "ko": "단어 오류율(WER)"
+    },
+    "definition": {
+      "ko": "음성을 글로 옮긴 결과에서 틀리거나 빠지거나 잘못 끼어든 단어가 전체 단어 중 얼마인지를 나타낸 비율이다. 숫자가 낮을수록 받아쓰기가 정확하다는 뜻이다. 음성 인식 모델의 성능을 비교할 때 가장 널리 쓰는 기준이다."
+    },
+    "plain": {
+      "ko": "받아쓴 글에서 틀린 단어가 차지하는 비율로, 낮을수록 정확하다."
+    },
+    "firstSeen": "2026-12-11",
     "count": 1
   }
 ];
