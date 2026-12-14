@@ -19,7 +19,7 @@ SAB.glossary = [
       "en": "A program that calls tools, reads the results, and decides its next step without a human directing each move — unlike a chatbot, which answers once per question."
     },
     "firstSeen": "2026-09-01",
-    "count": 270,
+    "count": 277,
     "plain": {
       "ko": "목표를 주면 필요한 도구를 쓰며 여러 단계의 일을 수행하는 AI입니다."
     }
@@ -67,7 +67,7 @@ SAB.glossary = [
       "en": "A fixed problem set used to measure model capability. Scores inflate once the questions leak into training data, which is pushing the field toward held-out, private sets."
     },
     "firstSeen": "2026-09-01",
-    "count": 41,
+    "count": 43,
     "plain": {
       "ko": "정해진 문제로 AI의 실력을 비교하는 시험입니다."
     }
@@ -83,7 +83,7 @@ SAB.glossary = [
       "en": "The field — and the property — of getting a model to act in line with human intent and values. Treated as a separate problem from raw capability."
     },
     "firstSeen": "2026-09-01",
-    "count": 35,
+    "count": 37,
     "plain": {
       "ko": "AI가 사람의 의도와 가치에 맞게 행동하도록 만드는 일입니다."
     }
@@ -163,7 +163,7 @@ SAB.glossary = [
       "en": "A term for the most advanced large-scale AI models at the current state of the art. Because their capabilities are broad, regulators treat them as a separate category subject to extra review, on the view that they carry national-security-relevant risks such as cyberattack or weapons development."
     },
     "firstSeen": "2026-09-03",
-    "count": 92,
+    "count": 93,
     "plain": {
       "ko": "현재 가장 앞선 수준의 성능을 가진 AI를 가리키는 말입니다."
     }
@@ -191,7 +191,7 @@ SAB.glossary = [
       "ko": "이름표(키) 하나로 값을 넣고 꺼내는 가장 단순한 형태의 데이터베이스다. 표와 관계를 다루는 관계형 데이터베이스보다 기능은 적지만 그만큼 빠르고, 여러 대에 나눠 담기 쉬워 대규모 서비스의 설정값·카운터·메타데이터 보관에 널리 쓰인다."
     },
     "firstSeen": "2026-09-04",
-    "count": 3,
+    "count": 4,
     "plain": {
       "ko": "이름표 하나로 필요한 값을 저장하고 찾아오는 데이터 보관 방식입니다."
     }
@@ -429,7 +429,7 @@ SAB.glossary = [
       "ko": "규제 대상인 기업이 규제 기관이나 입법 과정에 영향을 미쳐 규제를 자신에게 유리한 방향으로 만드는 현상이다. 이미 시장을 선점한 기업이 강한 규제를 요구해 후발 주자의 진입을 막는 경우가 대표적 사례로 꼽힌다."
     },
     "firstSeen": "2026-09-14",
-    "count": 7,
+    "count": 8,
     "plain": {
       "ko": "규제받는 기업이 규칙을 만드는 기관에 영향을 줘 자신에게 유리하게 바꾸는 현상입니다."
     }
@@ -1930,6 +1930,34 @@ SAB.glossary = [
       "ko": "받아쓴 글에서 틀린 단어가 차지하는 비율로, 낮을수록 정확하다."
     },
     "firstSeen": "2026-12-11",
+    "count": 1
+  },
+  {
+    "id": "virtual-machine",
+    "term": {
+      "ko": "가상머신"
+    },
+    "definition": {
+      "ko": "한 대의 컴퓨터 안에 소프트웨어로 만든 독립된 가상 컴퓨터다. 그 안에서 일어나는 일은 바깥 시스템과 분리돼 있어, 문제가 생겨도 다른 곳에 번지지 않는다."
+    },
+    "plain": {
+      "ko": "컴퓨터 안에 따로 칸막이를 친 가짜 컴퓨터로, 그 안의 작업이 밖에 영향을 주지 않는다."
+    },
+    "firstSeen": "2026-12-15",
+    "count": 1
+  },
+  {
+    "id": "digital-twin",
+    "term": {
+      "ko": "디지털 트윈(AI 복제본)"
+    },
+    "definition": {
+      "ko": "실제 사람이나 사물의 특성을 본떠 컴퓨터 안에 만든 가상의 쌍둥이다. 이 기사에서는 특정인을 인터뷰한 내용으로 학습해, 그 사람이 할 법한 답을 대신 내놓는 AI를 가리킨다."
+    },
+    "plain": {
+      "ko": "실제 사람처럼 대답하도록 그 사람의 생각을 본떠 만든 AI다."
+    },
+    "firstSeen": "2026-12-15",
     "count": 1
   }
 ];
