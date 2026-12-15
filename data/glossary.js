@@ -19,7 +19,7 @@ SAB.glossary = [
       "en": "A program that calls tools, reads the results, and decides its next step without a human directing each move — unlike a chatbot, which answers once per question."
     },
     "firstSeen": "2026-09-01",
-    "count": 277,
+    "count": 281,
     "plain": {
       "ko": "목표를 주면 필요한 도구를 쓰며 여러 단계의 일을 수행하는 AI입니다."
     }
@@ -83,7 +83,7 @@ SAB.glossary = [
       "en": "The field — and the property — of getting a model to act in line with human intent and values. Treated as a separate problem from raw capability."
     },
     "firstSeen": "2026-09-01",
-    "count": 37,
+    "count": 38,
     "plain": {
       "ko": "AI가 사람의 의도와 가치에 맞게 행동하도록 만드는 일입니다."
     }
@@ -163,7 +163,7 @@ SAB.glossary = [
       "en": "A term for the most advanced large-scale AI models at the current state of the art. Because their capabilities are broad, regulators treat them as a separate category subject to extra review, on the view that they carry national-security-relevant risks such as cyberattack or weapons development."
     },
     "firstSeen": "2026-09-03",
-    "count": 93,
+    "count": 94,
     "plain": {
       "ko": "현재 가장 앞선 수준의 성능을 가진 AI를 가리키는 말입니다."
     }
@@ -261,7 +261,7 @@ SAB.glossary = [
       "ko": "새 기술을 본격 도입하기 전에 작은 범위에서 실제로 작동하는지 시험해 보는 단계다. 성공해도 전사 확산으로 이어지지 않고 시범사업에 머무는 경우가 많아, 이 지점에 갇히는 현상을 '파일럿의 벽'이라 부른다."
     },
     "firstSeen": "2026-09-06",
-    "count": 18,
+    "count": 19,
     "plain": {
       "ko": "새 기술을 본격적으로 도입하기 전에 작은 규모로 가능한지 시험하는 단계입니다."
     }
@@ -303,7 +303,7 @@ SAB.glossary = [
       "ko": "AI가 사람의 개입 없이 스스로 자신의 성능을 높이고, 그렇게 개선된 능력으로 다시 자신을 개선하는 과정을 뜻한다. 한 번 시작되면 개선 속도가 점점 빨라질 수 있어 통제 시점을 놓칠 위험이 안전 논의의 핵심 쟁점으로 꼽힌다."
     },
     "firstSeen": "2026-09-08",
-    "count": 19,
+    "count": 20,
     "plain": {
       "ko": "AI가 자신의 성능을 높이고, 개선된 능력으로 다시 자신을 개선하는 과정입니다."
     }
@@ -684,7 +684,7 @@ SAB.glossary = [
       "ko": "거의 모든 면에서 사람보다 훨씬 똑똑한 AI를 가리키는 말이다."
     },
     "firstSeen": "2026-09-30",
-    "count": 6
+    "count": 7
   },
   {
     "id": "world-model",
@@ -1538,7 +1538,7 @@ SAB.glossary = [
       "ko": "AI 도구가 바깥 데이터나 서비스에 붙을 때 쓰는 공통 연결 규칙이다."
     },
     "firstSeen": "2026-11-13",
-    "count": 7
+    "count": 8
   },
   {
     "id": "responsible-scaling-policy",
@@ -1692,7 +1692,7 @@ SAB.glossary = [
       "ko": "내가 고친 코드를 팀 전체 코드에 합쳐도 되는지 동료에게 검토를 부탁하는 요청이다."
     },
     "firstSeen": "2026-11-24",
-    "count": 1
+    "count": 2
   },
   {
     "id": "minibinder",
@@ -1748,7 +1748,7 @@ SAB.glossary = [
       "ko": "로봇 같은 기계에 들어가 현실에서 직접 몸을 움직이는 인공지능."
     },
     "firstSeen": "2026-11-28",
-    "count": 7
+    "count": 8
   },
   {
     "id": "post-quantum-cryptography",
@@ -1958,6 +1958,20 @@ SAB.glossary = [
       "ko": "실제 사람처럼 대답하도록 그 사람의 생각을 본떠 만든 AI다."
     },
     "firstSeen": "2026-12-15",
+    "count": 1
+  },
+  {
+    "id": "indicators-of-compromise",
+    "term": {
+      "ko": "침해 지표(IoC)"
+    },
+    "definition": {
+      "ko": "해킹이나 악성 활동이 있었다는 흔적을 보여 주는 정보 목록이다. 공격자가 쓴 인터넷 주소, 서버 IP, 악성 파일의 특징 같은 것이 들어간다. 보안 담당자는 이 목록을 자기 시스템과 대조해 같은 공격자가 들어왔는지 확인한다."
+    },
+    "plain": {
+      "ko": "나쁜 활동이 있었다는 흔적(주소·파일 특징 등)을 모아 둔 목록이다."
+    },
+    "firstSeen": "2026-12-16",
     "count": 1
   }
 ];
