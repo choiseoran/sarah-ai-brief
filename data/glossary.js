@@ -19,7 +19,7 @@ SAB.glossary = [
       "en": "A program that calls tools, reads the results, and decides its next step without a human directing each move — unlike a chatbot, which answers once per question."
     },
     "firstSeen": "2026-09-01",
-    "count": 281,
+    "count": 285,
     "plain": {
       "ko": "목표를 주면 필요한 도구를 쓰며 여러 단계의 일을 수행하는 AI입니다."
     }
@@ -99,7 +99,7 @@ SAB.glossary = [
       "en": "Deliberately attacking a model before release to surface harmful outputs and bypasses, run by internal teams or outside experts."
     },
     "firstSeen": "2026-09-01",
-    "count": 23,
+    "count": 25,
     "plain": {
       "ko": "문제를 미리 찾으려고 AI를 일부러 공격하거나 곤란한 질문을 하는 점검입니다."
     }
@@ -115,7 +115,7 @@ SAB.glossary = [
       "en": "A separate layer that inspects inputs and outputs and blocks what falls outside policy — usually operated independently of the model’s own training."
     },
     "firstSeen": "2026-09-01",
-    "count": 55,
+    "count": 56,
     "plain": {
       "ko": "AI가 위험한 요청에 응하거나 부적절한 답을 내놓지 못하도록 두는 안전장치입니다."
     }
@@ -163,7 +163,7 @@ SAB.glossary = [
       "en": "A term for the most advanced large-scale AI models at the current state of the art. Because their capabilities are broad, regulators treat them as a separate category subject to extra review, on the view that they carry national-security-relevant risks such as cyberattack or weapons development."
     },
     "firstSeen": "2026-09-03",
-    "count": 94,
+    "count": 96,
     "plain": {
       "ko": "현재 가장 앞선 수준의 성능을 가진 AI를 가리키는 말입니다."
     }
@@ -583,7 +583,7 @@ SAB.glossary = [
       "ko": "소프트웨어 제작사가 아직 알지 못하거나 패치를 내놓지 않은 보안 취약점을 가리킨다. 방어할 시간이 '0일'이라는 뜻으로, 공개되거나 악용되는 시점에 사용자를 보호할 수단이 없어 특히 위험하게 취급된다."
     },
     "firstSeen": "2026-09-22",
-    "count": 3,
+    "count": 5,
     "plain": {
       "ko": "제작사가 아직 모르거나 수정하지 못한 프로그램의 보안 결함입니다."
     }
@@ -782,7 +782,7 @@ SAB.glossary = [
       "ko": "허락받고 해커처럼 시스템을 공격해 보며 보안 약점을 미리 찾는 점검이다."
     },
     "firstSeen": "2026-10-04",
-    "count": 7
+    "count": 8
   },
   {
     "id": "core-network",
@@ -1258,7 +1258,7 @@ SAB.glossary = [
       "ko": "AI에게 원하는 기능을 말로 설명해 프로그램을 대신 만들게 하는 방식."
     },
     "firstSeen": "2026-11-01",
-    "count": 5
+    "count": 6
   },
   {
     "id": "ai-transformation",
@@ -1748,7 +1748,7 @@ SAB.glossary = [
       "ko": "로봇 같은 기계에 들어가 현실에서 직접 몸을 움직이는 인공지능."
     },
     "firstSeen": "2026-11-28",
-    "count": 8
+    "count": 10
   },
   {
     "id": "post-quantum-cryptography",
@@ -1972,6 +1972,20 @@ SAB.glossary = [
       "ko": "나쁜 활동이 있었다는 흔적(주소·파일 특징 등)을 모아 둔 목록이다."
     },
     "firstSeen": "2026-12-16",
+    "count": 1
+  },
+  {
+    "id": "preliminary-injunction",
+    "term": {
+      "ko": "가처분(예비적 금지명령)"
+    },
+    "definition": {
+      "ko": "재판이 끝나기 전에 법원이 임시로 어떤 행동을 멈추라고 명령하는 것이다. 판결을 기다리는 동안 돌이킬 수 없는 피해가 생기는 것을 막으려는 장치다. 최종 판결과 별개로 먼저 내려진다."
+    },
+    "plain": {
+      "ko": "재판 결과가 나오기 전에 법원이 임시로 멈추라고 하는 명령."
+    },
+    "firstSeen": "2026-12-17",
     "count": 1
   }
 ];
