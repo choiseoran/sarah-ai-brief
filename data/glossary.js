@@ -19,7 +19,7 @@ SAB.glossary = [
       "en": "A program that calls tools, reads the results, and decides its next step without a human directing each move — unlike a chatbot, which answers once per question."
     },
     "firstSeen": "2026-09-01",
-    "count": 285,
+    "count": 286,
     "plain": {
       "ko": "목표를 주면 필요한 도구를 쓰며 여러 단계의 일을 수행하는 AI입니다."
     }
@@ -99,7 +99,7 @@ SAB.glossary = [
       "en": "Deliberately attacking a model before release to surface harmful outputs and bypasses, run by internal teams or outside experts."
     },
     "firstSeen": "2026-09-01",
-    "count": 25,
+    "count": 26,
     "plain": {
       "ko": "문제를 미리 찾으려고 AI를 일부러 공격하거나 곤란한 질문을 하는 점검입니다."
     }
@@ -115,7 +115,7 @@ SAB.glossary = [
       "en": "A separate layer that inspects inputs and outputs and blocks what falls outside policy — usually operated independently of the model’s own training."
     },
     "firstSeen": "2026-09-01",
-    "count": 56,
+    "count": 57,
     "plain": {
       "ko": "AI가 위험한 요청에 응하거나 부적절한 답을 내놓지 못하도록 두는 안전장치입니다."
     }
@@ -163,7 +163,7 @@ SAB.glossary = [
       "en": "A term for the most advanced large-scale AI models at the current state of the art. Because their capabilities are broad, regulators treat them as a separate category subject to extra review, on the view that they carry national-security-relevant risks such as cyberattack or weapons development."
     },
     "firstSeen": "2026-09-03",
-    "count": 96,
+    "count": 97,
     "plain": {
       "ko": "현재 가장 앞선 수준의 성능을 가진 AI를 가리키는 말입니다."
     }
@@ -373,7 +373,7 @@ SAB.glossary = [
       "ko": "AI 도구를 단순히 다루는 것을 넘어 언제, 어떻게, 왜 써야 하는지 판단하며 책임 있게 협업하는 능력을 말한다. 결과물을 비판적으로 검토하고 자신의 사고력을 유지하는 태도까지 포함한다."
     },
     "firstSeen": "2026-09-11",
-    "count": 2,
+    "count": 3,
     "plain": {
       "ko": "AI를 언제 어떻게 써야 하는지 판단하고 결과를 검토하며 활용하는 능력입니다."
     }
@@ -684,7 +684,7 @@ SAB.glossary = [
       "ko": "거의 모든 면에서 사람보다 훨씬 똑똑한 AI를 가리키는 말이다."
     },
     "firstSeen": "2026-09-30",
-    "count": 7
+    "count": 8
   },
   {
     "id": "world-model",
@@ -1496,7 +1496,7 @@ SAB.glossary = [
       "ko": "보낸 사람과 받는 사람만 내용을 볼 수 있고 서비스 회사도 못 보게 잠그는 방식."
     },
     "firstSeen": "2026-11-11",
-    "count": 2
+    "count": 3
   },
   {
     "id": "gpu-kernel",
@@ -1636,7 +1636,7 @@ SAB.glossary = [
       "ko": "AI로 실제 사람이 하지 않은 말이나 행동을 진짜처럼 꾸며 만든 영상이나 사진이다."
     },
     "firstSeen": "2026-11-18",
-    "count": 7
+    "count": 8
   },
   {
     "id": "hyperparameter",
@@ -1762,7 +1762,7 @@ SAB.glossary = [
       "ko": "미래의 양자컴퓨터로도 풀기 어렵게 만든 새로운 암호 방식이다."
     },
     "firstSeen": "2026-11-29",
-    "count": 8
+    "count": 9
   },
   {
     "id": "riemann-hypothesis",
@@ -1986,6 +1986,20 @@ SAB.glossary = [
       "ko": "재판 결과가 나오기 전에 법원이 임시로 멈추라고 하는 명령."
     },
     "firstSeen": "2026-12-17",
+    "count": 1
+  },
+  {
+    "id": "predictive-maintenance",
+    "term": {
+      "ko": "예지보전"
+    },
+    "definition": {
+      "ko": "설비에서 나오는 온도·전류 같은 신호의 변화를 분석해 고장이 나기 전에 미리 가능성을 파악하고 정비하는 방식이다. 고장이 난 뒤에 고치는 사후 대응과 달리, 멈추기 전에 점검할 시간을 확보하는 것이 목적이다."
+    },
+    "plain": {
+      "ko": "기계가 고장 나기 전에 이상 신호를 미리 알아채 고치는 관리 방식이다."
+    },
+    "firstSeen": "2026-12-18",
     "count": 1
   }
 ];
