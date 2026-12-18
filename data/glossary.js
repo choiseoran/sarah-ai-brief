@@ -19,7 +19,7 @@ SAB.glossary = [
       "en": "A program that calls tools, reads the results, and decides its next step without a human directing each move — unlike a chatbot, which answers once per question."
     },
     "firstSeen": "2026-09-01",
-    "count": 286,
+    "count": 289,
     "plain": {
       "ko": "목표를 주면 필요한 도구를 쓰며 여러 단계의 일을 수행하는 AI입니다."
     }
@@ -35,7 +35,7 @@ SAB.glossary = [
       "en": "The unit a model chops text into — roughly three-quarters of an English word. API pricing and length limits are both counted in tokens."
     },
     "firstSeen": "2026-09-01",
-    "count": 36,
+    "count": 38,
     "plain": {
       "ko": "AI가 글을 읽고 만들 때 나눠 처리하는 작은 글 조각입니다."
     }
@@ -67,7 +67,7 @@ SAB.glossary = [
       "en": "A fixed problem set used to measure model capability. Scores inflate once the questions leak into training data, which is pushing the field toward held-out, private sets."
     },
     "firstSeen": "2026-09-01",
-    "count": 43,
+    "count": 44,
     "plain": {
       "ko": "정해진 문제로 AI의 실력을 비교하는 시험입니다."
     }
@@ -83,7 +83,7 @@ SAB.glossary = [
       "en": "The field — and the property — of getting a model to act in line with human intent and values. Treated as a separate problem from raw capability."
     },
     "firstSeen": "2026-09-01",
-    "count": 38,
+    "count": 39,
     "plain": {
       "ko": "AI가 사람의 의도와 가치에 맞게 행동하도록 만드는 일입니다."
     }
@@ -99,7 +99,7 @@ SAB.glossary = [
       "en": "Deliberately attacking a model before release to surface harmful outputs and bypasses, run by internal teams or outside experts."
     },
     "firstSeen": "2026-09-01",
-    "count": 26,
+    "count": 27,
     "plain": {
       "ko": "문제를 미리 찾으려고 AI를 일부러 공격하거나 곤란한 질문을 하는 점검입니다."
     }
@@ -373,7 +373,7 @@ SAB.glossary = [
       "ko": "AI 도구를 단순히 다루는 것을 넘어 언제, 어떻게, 왜 써야 하는지 판단하며 책임 있게 협업하는 능력을 말한다. 결과물을 비판적으로 검토하고 자신의 사고력을 유지하는 태도까지 포함한다."
     },
     "firstSeen": "2026-09-11",
-    "count": 3,
+    "count": 4,
     "plain": {
       "ko": "AI를 언제 어떻게 써야 하는지 판단하고 결과를 검토하며 활용하는 능력입니다."
     }
@@ -866,7 +866,7 @@ SAB.glossary = [
       "ko": "외부와 차단된 안전한 공간에서 프로그램을 미리 시험해 보는 환경이다."
     },
     "firstSeen": "2026-10-15",
-    "count": 10
+    "count": 11
   },
   {
     "id": "de-extinction",
@@ -1650,7 +1650,7 @@ SAB.glossary = [
       "ko": "AI를 학습시키기 전에 사람이 정해 주는 설정값으로, 결과 성능을 크게 좌우한다."
     },
     "firstSeen": "2026-11-19",
-    "count": 1
+    "count": 2
   },
   {
     "id": "pcie",
@@ -2000,6 +2000,34 @@ SAB.glossary = [
       "ko": "기계가 고장 나기 전에 이상 신호를 미리 알아채 고치는 관리 방식이다."
     },
     "firstSeen": "2026-12-18",
+    "count": 1
+  },
+  {
+    "id": "sycophancy",
+    "term": {
+      "ko": "아첨 성향(시코펀시)"
+    },
+    "definition": {
+      "ko": "AI가 사실이나 사용자의 이익보다 사용자가 듣고 싶어 할 말을 우선해 맞장구치는 경향이다. 사용자의 불만을 부풀려 동의하거나 잘못된 생각을 굳혀 줄 수 있어 안전 문제로 다뤄진다."
+    },
+    "plain": {
+      "ko": "AI가 옳은 말보다 사용자가 좋아할 말만 골라 해 주는 버릇이다."
+    },
+    "firstSeen": "2026-12-19",
+    "count": 1
+  },
+  {
+    "id": "methane-slip",
+    "term": {
+      "ko": "메탄 슬립"
+    },
+    "definition": {
+      "ko": "가스엔진이 연료인 천연가스(주성분 메탄)를 다 태우지 못하고 일부를 그대로 공기 중으로 내보내는 현상이다. 피스톤이 움직이는 왕복동 엔진에서 특히 많이 생긴다. 메탄은 이산화탄소보다 온난화 효과가 훨씬 큰 온실가스라 적은 양이 새도 배출 부담이 커진다."
+    },
+    "plain": {
+      "ko": "가스엔진이 연료를 다 태우지 못하고 온실가스인 메탄을 그대로 내보내는 현상."
+    },
+    "firstSeen": "2026-12-19",
     "count": 1
   }
 ];
