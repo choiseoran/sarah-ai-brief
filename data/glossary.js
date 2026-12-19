@@ -19,7 +19,7 @@ SAB.glossary = [
       "en": "A program that calls tools, reads the results, and decides its next step without a human directing each move — unlike a chatbot, which answers once per question."
     },
     "firstSeen": "2026-09-01",
-    "count": 289,
+    "count": 293,
     "plain": {
       "ko": "목표를 주면 필요한 도구를 쓰며 여러 단계의 일을 수행하는 AI입니다."
     }
@@ -163,7 +163,7 @@ SAB.glossary = [
       "en": "A term for the most advanced large-scale AI models at the current state of the art. Because their capabilities are broad, regulators treat them as a separate category subject to extra review, on the view that they carry national-security-relevant risks such as cyberattack or weapons development."
     },
     "firstSeen": "2026-09-03",
-    "count": 97,
+    "count": 98,
     "plain": {
       "ko": "현재 가장 앞선 수준의 성능을 가진 AI를 가리키는 말입니다."
     }
@@ -303,7 +303,7 @@ SAB.glossary = [
       "ko": "AI가 사람의 개입 없이 스스로 자신의 성능을 높이고, 그렇게 개선된 능력으로 다시 자신을 개선하는 과정을 뜻한다. 한 번 시작되면 개선 속도가 점점 빨라질 수 있어 통제 시점을 놓칠 위험이 안전 논의의 핵심 쟁점으로 꼽힌다."
     },
     "firstSeen": "2026-09-08",
-    "count": 20,
+    "count": 21,
     "plain": {
       "ko": "AI가 자신의 성능을 높이고, 개선된 능력으로 다시 자신을 개선하는 과정입니다."
     }
@@ -684,7 +684,7 @@ SAB.glossary = [
       "ko": "거의 모든 면에서 사람보다 훨씬 똑똑한 AI를 가리키는 말이다."
     },
     "firstSeen": "2026-09-30",
-    "count": 8
+    "count": 9
   },
   {
     "id": "world-model",
@@ -1272,7 +1272,7 @@ SAB.glossary = [
       "ko": "회사 업무 전반에 AI를 들여 일하는 방식을 바꾸는 일이다."
     },
     "firstSeen": "2026-11-01",
-    "count": 11
+    "count": 12
   },
   {
     "id": "credit-default-swap",
@@ -1510,7 +1510,7 @@ SAB.glossary = [
       "ko": "GPU가 실제로 돌리는 작은 계산 프로그램으로, 잘 짜면 같은 칩도 더 빨라진다."
     },
     "firstSeen": "2026-11-11",
-    "count": 1
+    "count": 2
   },
   {
     "id": "lidar",
@@ -1552,7 +1552,7 @@ SAB.glossary = [
       "ko": "AI가 강해질수록 더 엄격한 안전 조치를 먼저 갖추도록 정한 회사 규칙."
     },
     "firstSeen": "2026-11-14",
-    "count": 1
+    "count": 2
   },
   {
     "id": "ocean-thermal-energy-conversion",
@@ -2028,6 +2028,20 @@ SAB.glossary = [
       "ko": "가스엔진이 연료를 다 태우지 못하고 온실가스인 메탄을 그대로 내보내는 현상."
     },
     "firstSeen": "2026-12-19",
+    "count": 1
+  },
+  {
+    "id": "security-operations-center",
+    "term": {
+      "ko": "보안운영센터(SOC)"
+    },
+    "definition": {
+      "ko": "기업이나 기관의 전산망을 24시간 지켜보며 해킹 시도 같은 이상 징후를 찾아내고 대응하는 조직이나 시설이다. 보안 장비가 울리는 경보를 사람이 확인하고 실제 공격인지 판단하는 일이 주된 업무다."
+    },
+    "plain": {
+      "ko": "회사 전산망을 늘 지켜보며 해킹을 찾아 막는 보안 관제실이다."
+    },
+    "firstSeen": "2026-12-20",
     "count": 1
   }
 ];
