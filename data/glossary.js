@@ -19,7 +19,7 @@ SAB.glossary = [
       "en": "A program that calls tools, reads the results, and decides its next step without a human directing each move — unlike a chatbot, which answers once per question."
     },
     "firstSeen": "2026-09-01",
-    "count": 293,
+    "count": 295,
     "plain": {
       "ko": "목표를 주면 필요한 도구를 쓰며 여러 단계의 일을 수행하는 AI입니다."
     }
@@ -163,7 +163,7 @@ SAB.glossary = [
       "en": "A term for the most advanced large-scale AI models at the current state of the art. Because their capabilities are broad, regulators treat them as a separate category subject to extra review, on the view that they carry national-security-relevant risks such as cyberattack or weapons development."
     },
     "firstSeen": "2026-09-03",
-    "count": 98,
+    "count": 99,
     "plain": {
       "ko": "현재 가장 앞선 수준의 성능을 가진 AI를 가리키는 말입니다."
     }
@@ -471,7 +471,7 @@ SAB.glossary = [
       "ko": "AI 가 대량으로 생성해 인터넷에 뿌리는 저품질 콘텐츠를 가리키는 속어다. 사람이 검토하지 않고 자동으로 만들어져 정보 가치가 낮고 양만 많다는 뜻에서 '찌꺼기'라는 이름이 붙었다. 검색 결과, 소셜미디어, 이메일을 채워 진짜 정보를 찾기 어렵게 만드는 문제로 지적된다."
     },
     "firstSeen": "2026-09-15",
-    "count": 16,
+    "count": 17,
     "plain": {
       "ko": "AI로 대량 생산한, 정보 가치가 낮은 글이나 이미지 같은 콘텐츠를 뜻합니다."
     }
@@ -642,7 +642,7 @@ SAB.glossary = [
       "ko": "AI 계산을 빠르고 전기를 적게 쓰며 처리하도록 PC나 휴대폰에 넣는 전용 칩이다."
     },
     "firstSeen": "2026-09-26",
-    "count": 6
+    "count": 7
   },
   {
     "id": "supply-chain-risk",
@@ -782,7 +782,7 @@ SAB.glossary = [
       "ko": "허락받고 해커처럼 시스템을 공격해 보며 보안 약점을 미리 찾는 점검이다."
     },
     "firstSeen": "2026-10-04",
-    "count": 8
+    "count": 9
   },
   {
     "id": "core-network",
@@ -852,7 +852,7 @@ SAB.glossary = [
       "ko": "글이나 사진의 뜻을 숫자로 바꿔 비슷한 것끼리 찾을 수 있게 하는 방법이다."
     },
     "firstSeen": "2026-10-07",
-    "count": 7
+    "count": 8
   },
   {
     "id": "sandbox",
@@ -1048,7 +1048,7 @@ SAB.glossary = [
       "ko": "다른 AI가 한 답을 모아 새 AI를 가르치는 방법이다."
     },
     "firstSeen": "2026-10-21",
-    "count": 1
+    "count": 2
   },
   {
     "id": "long-term-benefit-trust",
@@ -1384,7 +1384,7 @@ SAB.glossary = [
       "ko": "나라가 외국 기술에 기대지 않고 직접 만들어 운영하는 AI를 말한다."
     },
     "firstSeen": "2026-11-06",
-    "count": 6
+    "count": 7
   },
   {
     "id": "decompilation",
@@ -1426,7 +1426,7 @@ SAB.glossary = [
       "ko": "나라가 안보 때문에 특정 물건을 아무에게나 팔지 못하게 막는 제도."
     },
     "firstSeen": "2026-11-08",
-    "count": 9
+    "count": 11
   },
   {
     "id": "motion-retargeting",
@@ -1776,7 +1776,7 @@ SAB.glossary = [
       "ko": "소수가 어떤 규칙으로 흩어져 있는지에 관한, 오랫동안 풀리지 않은 수학 문제다."
     },
     "firstSeen": "2026-12-01",
-    "count": 2
+    "count": 3
   },
   {
     "id": "car-t-therapy",
@@ -2042,6 +2042,20 @@ SAB.glossary = [
       "ko": "회사 전산망을 늘 지켜보며 해킹을 찾아 막는 보안 관제실이다."
     },
     "firstSeen": "2026-12-20",
+    "count": 1
+  },
+  {
+    "id": "auc",
+    "term": {
+      "ko": "곡선하면적(AUC)"
+    },
+    "definition": {
+      "ko": "AI 모델이 어떤 일이 일어날 사람과 일어나지 않을 사람을 얼마나 잘 구분하는지를 0에서 1 사이 숫자로 나타낸 성능 지표다. 1에 가까울수록 구분을 잘한다는 뜻이고, 0.5면 동전 던지기와 다를 바 없다는 뜻이다."
+    },
+    "plain": {
+      "ko": "AI가 결과가 생길 사람과 안 생길 사람을 얼마나 잘 가려내는지 1에 가까울수록 좋게 매긴 점수다."
+    },
+    "firstSeen": "2026-12-21",
     "count": 1
   }
 ];
