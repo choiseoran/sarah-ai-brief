@@ -19,7 +19,7 @@ SAB.glossary = [
       "en": "A program that calls tools, reads the results, and decides its next step without a human directing each move — unlike a chatbot, which answers once per question."
     },
     "firstSeen": "2026-09-01",
-    "count": 295,
+    "count": 299,
     "plain": {
       "ko": "목표를 주면 필요한 도구를 쓰며 여러 단계의 일을 수행하는 AI입니다."
     }
@@ -51,7 +51,7 @@ SAB.glossary = [
       "en": "Publishing a trained model’s parameter files so anyone can download and run it on their own hardware — distinct from full open source, which also releases the data and training code."
     },
     "firstSeen": "2026-09-01",
-    "count": 22,
+    "count": 23,
     "plain": {
       "ko": "학습을 마친 AI의 핵심 설정값을 내려받아 직접 실행할 수 있도록 공개한 것입니다."
     }
@@ -67,7 +67,7 @@ SAB.glossary = [
       "en": "A fixed problem set used to measure model capability. Scores inflate once the questions leak into training data, which is pushing the field toward held-out, private sets."
     },
     "firstSeen": "2026-09-01",
-    "count": 44,
+    "count": 45,
     "plain": {
       "ko": "정해진 문제로 AI의 실력을 비교하는 시험입니다."
     }
@@ -83,7 +83,7 @@ SAB.glossary = [
       "en": "The field — and the property — of getting a model to act in line with human intent and values. Treated as a separate problem from raw capability."
     },
     "firstSeen": "2026-09-01",
-    "count": 39,
+    "count": 40,
     "plain": {
       "ko": "AI가 사람의 의도와 가치에 맞게 행동하도록 만드는 일입니다."
     }
@@ -163,7 +163,7 @@ SAB.glossary = [
       "en": "A term for the most advanced large-scale AI models at the current state of the art. Because their capabilities are broad, regulators treat them as a separate category subject to extra review, on the view that they carry national-security-relevant risks such as cyberattack or weapons development."
     },
     "firstSeen": "2026-09-03",
-    "count": 99,
+    "count": 101,
     "plain": {
       "ko": "현재 가장 앞선 수준의 성능을 가진 AI를 가리키는 말입니다."
     }
@@ -471,7 +471,7 @@ SAB.glossary = [
       "ko": "AI 가 대량으로 생성해 인터넷에 뿌리는 저품질 콘텐츠를 가리키는 속어다. 사람이 검토하지 않고 자동으로 만들어져 정보 가치가 낮고 양만 많다는 뜻에서 '찌꺼기'라는 이름이 붙었다. 검색 결과, 소셜미디어, 이메일을 채워 진짜 정보를 찾기 어렵게 만드는 문제로 지적된다."
     },
     "firstSeen": "2026-09-15",
-    "count": 17,
+    "count": 18,
     "plain": {
       "ko": "AI로 대량 생산한, 정보 가치가 낮은 글이나 이미지 같은 콘텐츠를 뜻합니다."
     }
@@ -555,7 +555,7 @@ SAB.glossary = [
       "ko": "검색 엔진이나 AI 챗봇이 답을 직접 보여 주면서 언론사 사이트로 넘어오는 검색 유입이 사실상 0에 가까워지는 상황을 가리키는 말이다. 이용자가 요약만 읽고 원문 링크를 누르지 않게 되어 콘텐츠 제작자의 광고·구독 수익 기반이 무너지는 현상을 뜻한다."
     },
     "firstSeen": "2026-09-19",
-    "count": 2,
+    "count": 3,
     "plain": {
       "ko": "검색이나 AI가 답을 직접 보여줘 원래 사이트로 들어오는 방문자가 거의 사라지는 상황입니다."
     }
@@ -824,7 +824,7 @@ SAB.glossary = [
       "ko": "법이 모호할 때 법원이 정부 전문기관의 해석을 따르던 미국의 옛 판례 원칙이다."
     },
     "firstSeen": "2026-10-06",
-    "count": 1
+    "count": 2
   },
   {
     "id": "silicon-photonics",
@@ -950,7 +950,7 @@ SAB.glossary = [
       "ko": "파일을 누가 만들었고 나중에 바뀌지 않았는지 확인해 주는 전자 도장이다."
     },
     "firstSeen": "2026-10-18",
-    "count": 5
+    "count": 6
   },
   {
     "id": "operational-technology",
@@ -1510,7 +1510,7 @@ SAB.glossary = [
       "ko": "GPU가 실제로 돌리는 작은 계산 프로그램으로, 잘 짜면 같은 칩도 더 빨라진다."
     },
     "firstSeen": "2026-11-11",
-    "count": 2
+    "count": 4
   },
   {
     "id": "lidar",
@@ -1762,7 +1762,7 @@ SAB.glossary = [
       "ko": "미래의 양자컴퓨터로도 풀기 어렵게 만든 새로운 암호 방식이다."
     },
     "firstSeen": "2026-11-29",
-    "count": 9
+    "count": 10
   },
   {
     "id": "riemann-hypothesis",
@@ -1888,7 +1888,7 @@ SAB.glossary = [
       "ko": "인터넷 접속과 결제를 안전하게 지키는 데 널리 쓰이는 수학 기반 암호 방식이다."
     },
     "firstSeen": "2026-12-09",
-    "count": 1
+    "count": 2
   },
   {
     "id": "egocentric-video",
@@ -2028,7 +2028,7 @@ SAB.glossary = [
       "ko": "가스엔진이 연료를 다 태우지 못하고 온실가스인 메탄을 그대로 내보내는 현상."
     },
     "firstSeen": "2026-12-19",
-    "count": 1
+    "count": 2
   },
   {
     "id": "security-operations-center",
@@ -2056,6 +2056,20 @@ SAB.glossary = [
       "ko": "AI가 결과가 생길 사람과 안 생길 사람을 얼마나 잘 가려내는지 1에 가까울수록 좋게 매긴 점수다."
     },
     "firstSeen": "2026-12-21",
+    "count": 1
+  },
+  {
+    "id": "doctrine-of-double-effect",
+    "term": {
+      "ko": "이중 효과 원리"
+    },
+    "definition": {
+      "ko": "하나의 행동이 좋은 결과와 나쁜 결과를 함께 낳을 때 그 행동을 해도 되는지 따지는 가톨릭 윤리의 판단 기준이다. 행동 자체와 의도가 나쁘지 않고, 나쁜 결과가 목적을 이루는 수단이 아니며, 정도가 지나치지 않으면 허용된다고 본다. 설리번은 문제가 있는 과정을 거쳐 만들어진 AI를 써도 되는지 설명할 때 이 원리를 든다."
+    },
+    "plain": {
+      "ko": "좋은 일을 하려다 나쁜 결과도 따라올 때, 그 일을 해도 되는지 따지는 기준이다."
+    },
+    "firstSeen": "2026-12-22",
     "count": 1
   }
 ];
