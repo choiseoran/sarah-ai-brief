@@ -19,7 +19,7 @@ SAB.glossary = [
       "en": "A program that calls tools, reads the results, and decides its next step without a human directing each move — unlike a chatbot, which answers once per question."
     },
     "firstSeen": "2026-09-01",
-    "count": 299,
+    "count": 303,
     "plain": {
       "ko": "목표를 주면 필요한 도구를 쓰며 여러 단계의 일을 수행하는 AI입니다."
     }
@@ -67,7 +67,7 @@ SAB.glossary = [
       "en": "A fixed problem set used to measure model capability. Scores inflate once the questions leak into training data, which is pushing the field toward held-out, private sets."
     },
     "firstSeen": "2026-09-01",
-    "count": 45,
+    "count": 47,
     "plain": {
       "ko": "정해진 문제로 AI의 실력을 비교하는 시험입니다."
     }
@@ -83,7 +83,7 @@ SAB.glossary = [
       "en": "The field — and the property — of getting a model to act in line with human intent and values. Treated as a separate problem from raw capability."
     },
     "firstSeen": "2026-09-01",
-    "count": 40,
+    "count": 41,
     "plain": {
       "ko": "AI가 사람의 의도와 가치에 맞게 행동하도록 만드는 일입니다."
     }
@@ -99,7 +99,7 @@ SAB.glossary = [
       "en": "Deliberately attacking a model before release to surface harmful outputs and bypasses, run by internal teams or outside experts."
     },
     "firstSeen": "2026-09-01",
-    "count": 27,
+    "count": 28,
     "plain": {
       "ko": "문제를 미리 찾으려고 AI를 일부러 공격하거나 곤란한 질문을 하는 점검입니다."
     }
@@ -115,7 +115,7 @@ SAB.glossary = [
       "en": "A separate layer that inspects inputs and outputs and blocks what falls outside policy — usually operated independently of the model’s own training."
     },
     "firstSeen": "2026-09-01",
-    "count": 57,
+    "count": 58,
     "plain": {
       "ko": "AI가 위험한 요청에 응하거나 부적절한 답을 내놓지 못하도록 두는 안전장치입니다."
     }
@@ -261,7 +261,7 @@ SAB.glossary = [
       "ko": "새 기술을 본격 도입하기 전에 작은 범위에서 실제로 작동하는지 시험해 보는 단계다. 성공해도 전사 확산으로 이어지지 않고 시범사업에 머무는 경우가 많아, 이 지점에 갇히는 현상을 '파일럿의 벽'이라 부른다."
     },
     "firstSeen": "2026-09-06",
-    "count": 19,
+    "count": 20,
     "plain": {
       "ko": "새 기술을 본격적으로 도입하기 전에 작은 규모로 가능한지 시험하는 단계입니다."
     }
@@ -471,7 +471,7 @@ SAB.glossary = [
       "ko": "AI 가 대량으로 생성해 인터넷에 뿌리는 저품질 콘텐츠를 가리키는 속어다. 사람이 검토하지 않고 자동으로 만들어져 정보 가치가 낮고 양만 많다는 뜻에서 '찌꺼기'라는 이름이 붙었다. 검색 결과, 소셜미디어, 이메일을 채워 진짜 정보를 찾기 어렵게 만드는 문제로 지적된다."
     },
     "firstSeen": "2026-09-15",
-    "count": 18,
+    "count": 19,
     "plain": {
       "ko": "AI로 대량 생산한, 정보 가치가 낮은 글이나 이미지 같은 콘텐츠를 뜻합니다."
     }
@@ -555,7 +555,7 @@ SAB.glossary = [
       "ko": "검색 엔진이나 AI 챗봇이 답을 직접 보여 주면서 언론사 사이트로 넘어오는 검색 유입이 사실상 0에 가까워지는 상황을 가리키는 말이다. 이용자가 요약만 읽고 원문 링크를 누르지 않게 되어 콘텐츠 제작자의 광고·구독 수익 기반이 무너지는 현상을 뜻한다."
     },
     "firstSeen": "2026-09-19",
-    "count": 3,
+    "count": 4,
     "plain": {
       "ko": "검색이나 AI가 답을 직접 보여줘 원래 사이트로 들어오는 방문자가 거의 사라지는 상황입니다."
     }
@@ -1202,7 +1202,7 @@ SAB.glossary = [
       "ko": "AI가 읽는 글 속에 몰래 숨긴 명령으로 AI를 속여 엉뚱하게 움직이게 하는 공격이다."
     },
     "firstSeen": "2026-10-29",
-    "count": 2
+    "count": 3
   },
   {
     "id": "mixture-of-experts",
@@ -1272,7 +1272,7 @@ SAB.glossary = [
       "ko": "회사 업무 전반에 AI를 들여 일하는 방식을 바꾸는 일이다."
     },
     "firstSeen": "2026-11-01",
-    "count": 12
+    "count": 13
   },
   {
     "id": "credit-default-swap",
@@ -1538,7 +1538,7 @@ SAB.glossary = [
       "ko": "AI 도구가 바깥 데이터나 서비스에 붙을 때 쓰는 공통 연결 규칙이다."
     },
     "firstSeen": "2026-11-13",
-    "count": 8
+    "count": 9
   },
   {
     "id": "responsible-scaling-policy",
@@ -1776,7 +1776,7 @@ SAB.glossary = [
       "ko": "소수가 어떤 규칙으로 흩어져 있는지에 관한, 오랫동안 풀리지 않은 수학 문제다."
     },
     "firstSeen": "2026-12-01",
-    "count": 3
+    "count": 4
   },
   {
     "id": "car-t-therapy",
@@ -2070,6 +2070,34 @@ SAB.glossary = [
       "ko": "좋은 일을 하려다 나쁜 결과도 따라올 때, 그 일을 해도 되는지 따지는 기준이다."
     },
     "firstSeen": "2026-12-22",
+    "count": 1
+  },
+  {
+    "id": "consensus-estimate",
+    "term": {
+      "ko": "컨센서스 추정치"
+    },
+    "definition": {
+      "ko": "여러 증권사 분석가가 한 기업의 매출이나 이익을 예상한 값을 모아 평균 등으로 정리한 수치다. 기업이 실제 실적을 발표하면 이 수치와 비교해 시장의 기대보다 좋았는지 나빴는지를 판단한다."
+    },
+    "plain": {
+      "ko": "여러 전문가가 예상한 회사 실적을 하나로 모은 값이다."
+    },
+    "firstSeen": "2026-12-23",
+    "count": 1
+  },
+  {
+    "id": "right-of-publicity",
+    "term": {
+      "ko": "퍼블리시티권"
+    },
+    "definition": {
+      "ko": "자신의 이름, 얼굴, 목소리가 돈벌이에 쓰이는 것을 스스로 허락하거나 막을 수 있는 권리다. 예를 들어 회사가 유명인의 이름을 허락 없이 상품에 붙이면 이 권리를 침해할 수 있다. 미국에서는 주마다 보호하는 범위가 다르다."
+    },
+    "plain": {
+      "ko": "내 이름이나 얼굴, 목소리를 남이 허락 없이 돈벌이에 쓰지 못하게 할 권리다."
+    },
+    "firstSeen": "2026-12-23",
     "count": 1
   }
 ];
