@@ -19,7 +19,7 @@ SAB.glossary = [
       "en": "A program that calls tools, reads the results, and decides its next step without a human directing each move — unlike a chatbot, which answers once per question."
     },
     "firstSeen": "2026-09-01",
-    "count": 303,
+    "count": 306,
     "plain": {
       "ko": "목표를 주면 필요한 도구를 쓰며 여러 단계의 일을 수행하는 AI입니다."
     }
@@ -67,7 +67,7 @@ SAB.glossary = [
       "en": "A fixed problem set used to measure model capability. Scores inflate once the questions leak into training data, which is pushing the field toward held-out, private sets."
     },
     "firstSeen": "2026-09-01",
-    "count": 47,
+    "count": 49,
     "plain": {
       "ko": "정해진 문제로 AI의 실력을 비교하는 시험입니다."
     }
@@ -83,7 +83,7 @@ SAB.glossary = [
       "en": "The field — and the property — of getting a model to act in line with human intent and values. Treated as a separate problem from raw capability."
     },
     "firstSeen": "2026-09-01",
-    "count": 41,
+    "count": 42,
     "plain": {
       "ko": "AI가 사람의 의도와 가치에 맞게 행동하도록 만드는 일입니다."
     }
@@ -115,7 +115,7 @@ SAB.glossary = [
       "en": "A separate layer that inspects inputs and outputs and blocks what falls outside policy — usually operated independently of the model’s own training."
     },
     "firstSeen": "2026-09-01",
-    "count": 58,
+    "count": 59,
     "plain": {
       "ko": "AI가 위험한 요청에 응하거나 부적절한 답을 내놓지 못하도록 두는 안전장치입니다."
     }
@@ -401,7 +401,7 @@ SAB.glossary = [
       "ko": "AI 언어 모델이 실제로는 존재하지 않는 사실, 인용, 출처를 그럴듯하게 만들어 내는 현상이다. 모델은 정답을 찾는 것이 아니라 확률적으로 자연스러운 문장을 생성하기 때문에, 자신 있게 틀린 내용을 내놓을 수 있다. 법률·의료처럼 정확성이 중요한 분야에서는 사람이 원자료와 대조해 검증해야 한다."
     },
     "firstSeen": "2026-09-12",
-    "count": 13,
+    "count": 14,
     "plain": {
       "ko": "AI가 사실이 아닌 내용이나 없는 출처를 그럴듯하게 만들어 답하는 현상입니다."
     }
@@ -782,7 +782,7 @@ SAB.glossary = [
       "ko": "허락받고 해커처럼 시스템을 공격해 보며 보안 약점을 미리 찾는 점검이다."
     },
     "firstSeen": "2026-10-04",
-    "count": 9
+    "count": 10
   },
   {
     "id": "core-network",
@@ -1888,7 +1888,7 @@ SAB.glossary = [
       "ko": "인터넷 접속과 결제를 안전하게 지키는 데 널리 쓰이는 수학 기반 암호 방식이다."
     },
     "firstSeen": "2026-12-09",
-    "count": 2
+    "count": 3
   },
   {
     "id": "egocentric-video",
@@ -2014,7 +2014,7 @@ SAB.glossary = [
       "ko": "AI가 옳은 말보다 사용자가 좋아할 말만 골라 해 주는 버릇이다."
     },
     "firstSeen": "2026-12-19",
-    "count": 1
+    "count": 2
   },
   {
     "id": "methane-slip",
@@ -2098,6 +2098,34 @@ SAB.glossary = [
       "ko": "내 이름이나 얼굴, 목소리를 남이 허락 없이 돈벌이에 쓰지 못하게 할 권리다."
     },
     "firstSeen": "2026-12-23",
+    "count": 1
+  },
+  {
+    "id": "interim-relief",
+    "term": {
+      "ko": "임시 구제"
+    },
+    "definition": {
+      "ko": "정식 판단이 나오기 전에 신청인을 임시로 보호해 달라고 요청하는 절차다. 영국 고용심판소에서는 해고된 사람이 최종 결정 전까지 고용 관계나 급여를 유지해 달라고 신청할 때 쓰인다. 절차가 복잡하고 받아들여지는 경우가 드물다."
+    },
+    "plain": {
+      "ko": "최종 판단이 나오기 전까지 임시로 보호해 달라고 요청하는 절차."
+    },
+    "firstSeen": "2026-12-24",
+    "count": 1
+  },
+  {
+    "id": "security-patch",
+    "term": {
+      "ko": "보안 패치"
+    },
+    "definition": {
+      "ko": "이미 쓰고 있는 소프트웨어에서 발견된 보안상의 허점을 고치기 위해 제조사가 내놓는 수정 프로그램이다. 제조사가 만들어 배포해도 이용자가 설치하지 않으면 허점은 그대로 남는다. 설치 과정에서 서비스가 멈추거나 다른 프로그램과 충돌할 수 있어 기업은 미리 시험해 본 뒤 적용하기도 한다."
+    },
+    "plain": {
+      "ko": "프로그램에서 발견된 보안 구멍을 막기 위해 제조사가 내놓는 수정본이다."
+    },
+    "firstSeen": "2026-12-24",
     "count": 1
   }
 ];
