@@ -19,7 +19,7 @@ SAB.glossary = [
       "en": "A program that calls tools, reads the results, and decides its next step without a human directing each move — unlike a chatbot, which answers once per question."
     },
     "firstSeen": "2026-09-01",
-    "count": 310,
+    "count": 311,
     "plain": {
       "ko": "목표를 주면 필요한 도구를 쓰며 여러 단계의 일을 수행하는 AI입니다."
     }
@@ -163,7 +163,7 @@ SAB.glossary = [
       "en": "A term for the most advanced large-scale AI models at the current state of the art. Because their capabilities are broad, regulators treat them as a separate category subject to extra review, on the view that they carry national-security-relevant risks such as cyberattack or weapons development."
     },
     "firstSeen": "2026-09-03",
-    "count": 101,
+    "count": 102,
     "plain": {
       "ko": "현재 가장 앞선 수준의 성능을 가진 AI를 가리키는 말입니다."
     }
@@ -684,7 +684,7 @@ SAB.glossary = [
       "ko": "거의 모든 면에서 사람보다 훨씬 똑똑한 AI를 가리키는 말이다."
     },
     "firstSeen": "2026-09-30",
-    "count": 10
+    "count": 11
   },
   {
     "id": "world-model",
@@ -1748,7 +1748,7 @@ SAB.glossary = [
       "ko": "로봇 같은 기계에 들어가 현실에서 직접 몸을 움직이는 인공지능."
     },
     "firstSeen": "2026-11-28",
-    "count": 11
+    "count": 12
   },
   {
     "id": "post-quantum-cryptography",
@@ -2140,6 +2140,34 @@ SAB.glossary = [
       "ko": "해커가 들어오려고 시도할 수 있는 문과 창문을 모두 합친 것이다."
     },
     "firstSeen": "2026-12-26",
+    "count": 1
+  },
+  {
+    "id": "pre-training",
+    "term": {
+      "ko": "사전학습"
+    },
+    "definition": {
+      "ko": "AI 모델을 만들 때 가장 먼저 거치는 단계로, 방대한 글을 읽혀 언어의 규칙과 폭넓은 지식을 익히게 하는 과정이다. 이후 특정한 일을 잘하도록 다듬는 단계가 이어진다. 많은 데이터와 계산 장비가 들어 개발 비용에서 큰 몫을 차지한다."
+    },
+    "plain": {
+      "ko": "AI에게 방대한 글을 읽혀 말과 지식의 기초를 익히게 하는 첫 학습 단계다."
+    },
+    "firstSeen": "2026-12-27",
+    "count": 1
+  },
+  {
+    "id": "cognitive-offloading",
+    "term": {
+      "ko": "인지적 부담 경감"
+    },
+    "definition": {
+      "ko": "기억하거나 계산하고 판단하는 일을 도구에 맡겨 머리를 덜 쓰는 것을 말한다. 전화번호를 외우지 않고 휴대전화에 저장해 두는 것이 흔한 예다. 편리하지만 스스로 생각하고 익힐 기회가 줄어들 수 있다."
+    },
+    "plain": {
+      "ko": "머리로 할 일을 도구에 맡겨 생각하는 수고를 더는 것."
+    },
+    "firstSeen": "2026-12-27",
     "count": 1
   }
 ];
