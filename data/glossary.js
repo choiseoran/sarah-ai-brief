@@ -115,7 +115,7 @@ SAB.glossary = [
       "en": "A separate layer that inspects inputs and outputs and blocks what falls outside policy — usually operated independently of the model’s own training."
     },
     "firstSeen": "2026-09-01",
-    "count": 59,
+    "count": 60,
     "plain": {
       "ko": "AI가 위험한 요청에 응하거나 부적절한 답을 내놓지 못하도록 두는 안전장치입니다."
     }
@@ -1258,7 +1258,7 @@ SAB.glossary = [
       "ko": "AI에게 원하는 기능을 말로 설명해 프로그램을 대신 만들게 하는 방식."
     },
     "firstSeen": "2026-11-01",
-    "count": 6
+    "count": 7
   },
   {
     "id": "ai-transformation",
@@ -1272,7 +1272,7 @@ SAB.glossary = [
       "ko": "회사 업무 전반에 AI를 들여 일하는 방식을 바꾸는 일이다."
     },
     "firstSeen": "2026-11-01",
-    "count": 14
+    "count": 15
   },
   {
     "id": "credit-default-swap",
@@ -1426,7 +1426,7 @@ SAB.glossary = [
       "ko": "나라가 안보 때문에 특정 물건을 아무에게나 팔지 못하게 막는 제도."
     },
     "firstSeen": "2026-11-08",
-    "count": 11
+    "count": 12
   },
   {
     "id": "motion-retargeting",
@@ -1468,7 +1468,7 @@ SAB.glossary = [
       "ko": "AI가 회사 자료를 알고 일하도록 연결하고, 비용과 모델 교체를 관리하는 운영 도구 묶음."
     },
     "firstSeen": "2026-11-10",
-    "count": 3
+    "count": 4
   },
   {
     "id": "label-noise",
@@ -1762,7 +1762,7 @@ SAB.glossary = [
       "ko": "미래의 양자컴퓨터로도 풀기 어렵게 만든 새로운 암호 방식이다."
     },
     "firstSeen": "2026-11-29",
-    "count": 10
+    "count": 11
   },
   {
     "id": "riemann-hypothesis",
@@ -2168,6 +2168,20 @@ SAB.glossary = [
       "ko": "머리로 할 일을 도구에 맡겨 생각하는 수고를 더는 것."
     },
     "firstSeen": "2026-12-27",
+    "count": 1
+  },
+  {
+    "id": "cryptanalysis",
+    "term": {
+      "ko": "암호 분석"
+    },
+    "definition": {
+      "ko": "암호로 잠근 정보를 열쇠 없이 풀 방법이 있는지 찾는 연구 분야다. 약점을 미리 찾아 더 안전한 암호를 만드는 데 쓰이지만, 같은 지식이 남의 정보를 훔쳐보는 데 쓰일 수도 있다."
+    },
+    "plain": {
+      "ko": "암호의 약점을 찾아 열쇠 없이도 풀 수 있는지 연구하는 일이다."
+    },
+    "firstSeen": "2026-12-28",
     "count": 1
   }
 ];
