@@ -19,7 +19,7 @@ SAB.glossary = [
       "en": "A program that calls tools, reads the results, and decides its next step without a human directing each move — unlike a chatbot, which answers once per question."
     },
     "firstSeen": "2026-09-01",
-    "count": 311,
+    "count": 316,
     "plain": {
       "ko": "목표를 주면 필요한 도구를 쓰며 여러 단계의 일을 수행하는 AI입니다."
     }
@@ -471,7 +471,7 @@ SAB.glossary = [
       "ko": "AI 가 대량으로 생성해 인터넷에 뿌리는 저품질 콘텐츠를 가리키는 속어다. 사람이 검토하지 않고 자동으로 만들어져 정보 가치가 낮고 양만 많다는 뜻에서 '찌꺼기'라는 이름이 붙었다. 검색 결과, 소셜미디어, 이메일을 채워 진짜 정보를 찾기 어렵게 만드는 문제로 지적된다."
     },
     "firstSeen": "2026-09-15",
-    "count": 19,
+    "count": 20,
     "plain": {
       "ko": "AI로 대량 생산한, 정보 가치가 낮은 글이나 이미지 같은 콘텐츠를 뜻합니다."
     }
@@ -583,7 +583,7 @@ SAB.glossary = [
       "ko": "소프트웨어 제작사가 아직 알지 못하거나 패치를 내놓지 않은 보안 취약점을 가리킨다. 방어할 시간이 '0일'이라는 뜻으로, 공개되거나 악용되는 시점에 사용자를 보호할 수단이 없어 특히 위험하게 취급된다."
     },
     "firstSeen": "2026-09-22",
-    "count": 5,
+    "count": 6,
     "plain": {
       "ko": "제작사가 아직 모르거나 수정하지 못한 프로그램의 보안 결함입니다."
     }
@@ -656,7 +656,7 @@ SAB.glossary = [
       "ko": "정부가 쓰는 제품이 제대로 작동하지 않게 될 위험으로, 지정되면 정부 거래에서 빠진다."
     },
     "firstSeen": "2026-09-26",
-    "count": 5
+    "count": 6
   },
   {
     "id": "webmcp",
@@ -1020,7 +1020,7 @@ SAB.glossary = [
       "ko": "AI 계산용 컴퓨터를 빌려주는 일을 전문으로 하는 신생 클라우드 회사다."
     },
     "firstSeen": "2026-10-20",
-    "count": 4
+    "count": 5
   },
   {
     "id": "dns",
@@ -1272,7 +1272,7 @@ SAB.glossary = [
       "ko": "회사 업무 전반에 AI를 들여 일하는 방식을 바꾸는 일이다."
     },
     "firstSeen": "2026-11-01",
-    "count": 15
+    "count": 16
   },
   {
     "id": "credit-default-swap",
@@ -1426,7 +1426,7 @@ SAB.glossary = [
       "ko": "나라가 안보 때문에 특정 물건을 아무에게나 팔지 못하게 막는 제도."
     },
     "firstSeen": "2026-11-08",
-    "count": 12
+    "count": 13
   },
   {
     "id": "motion-retargeting",
@@ -1538,7 +1538,7 @@ SAB.glossary = [
       "ko": "AI 도구가 바깥 데이터나 서비스에 붙을 때 쓰는 공통 연결 규칙이다."
     },
     "firstSeen": "2026-11-13",
-    "count": 9
+    "count": 10
   },
   {
     "id": "responsible-scaling-policy",
@@ -1692,7 +1692,7 @@ SAB.glossary = [
       "ko": "내가 고친 코드를 팀 전체 코드에 합쳐도 되는지 동료에게 검토를 부탁하는 요청이다."
     },
     "firstSeen": "2026-11-24",
-    "count": 2
+    "count": 3
   },
   {
     "id": "minibinder",
@@ -2182,6 +2182,34 @@ SAB.glossary = [
       "ko": "암호의 약점을 찾아 열쇠 없이도 풀 수 있는지 연구하는 일이다."
     },
     "firstSeen": "2026-12-28",
+    "count": 1
+  },
+  {
+    "id": "design-system",
+    "term": {
+      "ko": "디자인 시스템"
+    },
+    "definition": {
+      "ko": "버튼, 입력창, 메뉴 같은 화면 부품과 색상, 글꼴, 사용 규칙을 한데 묶어 둔 모음이다. 여러 사람이 나눠 만들어도 제품의 모양과 동작이 일관되게 유지되도록 돕는다. 매번 새로 그리지 않고 정해진 부품을 조립해 화면을 만든다."
+    },
+    "plain": {
+      "ko": "앱과 웹 화면을 일관되게 만들려고 버튼 같은 부품과 사용 규칙을 모아 둔 것."
+    },
+    "firstSeen": "2026-12-29",
+    "count": 1
+  },
+  {
+    "id": "brooks-law",
+    "term": {
+      "ko": "브룩스의 법칙"
+    },
+    "definition": {
+      "ko": "일정이 늦어진 소프트웨어 개발 프로젝트에 사람을 더 넣으면 오히려 더 늦어진다는 이론이다. 새로 온 사람을 가르치는 데 시간이 들고, 사람이 늘수록 서로 맞춰야 할 대화도 많아지기 때문이다."
+    },
+    "plain": {
+      "ko": "늦어진 개발 일에 사람을 더 넣으면 오히려 더 늦어진다는 이론이다."
+    },
+    "firstSeen": "2026-12-29",
     "count": 1
   }
 ];
