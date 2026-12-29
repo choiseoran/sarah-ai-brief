@@ -19,7 +19,7 @@ SAB.glossary = [
       "en": "A program that calls tools, reads the results, and decides its next step without a human directing each move — unlike a chatbot, which answers once per question."
     },
     "firstSeen": "2026-09-01",
-    "count": 316,
+    "count": 317,
     "plain": {
       "ko": "목표를 주면 필요한 도구를 쓰며 여러 단계의 일을 수행하는 AI입니다."
     }
@@ -471,7 +471,7 @@ SAB.glossary = [
       "ko": "AI 가 대량으로 생성해 인터넷에 뿌리는 저품질 콘텐츠를 가리키는 속어다. 사람이 검토하지 않고 자동으로 만들어져 정보 가치가 낮고 양만 많다는 뜻에서 '찌꺼기'라는 이름이 붙었다. 검색 결과, 소셜미디어, 이메일을 채워 진짜 정보를 찾기 어렵게 만드는 문제로 지적된다."
     },
     "firstSeen": "2026-09-15",
-    "count": 20,
+    "count": 21,
     "plain": {
       "ko": "AI로 대량 생산한, 정보 가치가 낮은 글이나 이미지 같은 콘텐츠를 뜻합니다."
     }
@@ -642,7 +642,7 @@ SAB.glossary = [
       "ko": "AI 계산을 빠르고 전기를 적게 쓰며 처리하도록 PC나 휴대폰에 넣는 전용 칩이다."
     },
     "firstSeen": "2026-09-26",
-    "count": 7
+    "count": 8
   },
   {
     "id": "supply-chain-risk",
@@ -1104,7 +1104,7 @@ SAB.glossary = [
       "ko": "AI가 앞서 읽은 내용을 다시 계산하지 않으려고 따로 적어 두는 임시 메모장이다."
     },
     "firstSeen": "2026-10-23",
-    "count": 2
+    "count": 3
   },
   {
     "id": "speech-to-speech-model",
@@ -1146,7 +1146,7 @@ SAB.glossary = [
       "ko": "직접 공장을 두지 않고 칩 설계만 맡는 회사를 말한다."
     },
     "firstSeen": "2026-10-25",
-    "count": 3
+    "count": 4
   },
   {
     "id": "scale-across",
@@ -1636,7 +1636,7 @@ SAB.glossary = [
       "ko": "AI로 실제 사람이 하지 않은 말이나 행동을 진짜처럼 꾸며 만든 영상이나 사진이다."
     },
     "firstSeen": "2026-11-18",
-    "count": 10
+    "count": 11
   },
   {
     "id": "hyperparameter",
@@ -2210,6 +2210,34 @@ SAB.glossary = [
       "ko": "늦어진 개발 일에 사람을 더 넣으면 오히려 더 늦어진다는 이론이다."
     },
     "firstSeen": "2026-12-29",
+    "count": 1
+  },
+  {
+    "id": "effective-altruism",
+    "term": {
+      "ko": "효율적 이타주의"
+    },
+    "definition": {
+      "ko": "한정된 돈과 시간으로 가장 많은 사람을 도울 방법을 증거와 계산으로 찾자는 사상이자 사회 운동이다. AI가 인류에게 큰 피해를 줄 위험을 미리 막는 일을 중요한 과제로 꼽는 사람이 많다."
+    },
+    "plain": {
+      "ko": "같은 돈과 시간으로 가장 큰 도움을 주는 방법을 따져 실천하자는 운동."
+    },
+    "firstSeen": "2026-12-30",
+    "count": 1
+  },
+  {
+    "id": "spyware",
+    "term": {
+      "ko": "스파이웨어"
+    },
+    "definition": {
+      "ko": "이용자가 모르는 사이에 컴퓨터나 스마트폰의 정보를 모아 외부로 보내는 프로그램을 말한다. 기기 사양이나 사용 기록부터 개인정보까지 수집 대상이 다양하다. 이용자에게 제대로 알리거나 동의를 받지 않는다는 점이 핵심 문제로 꼽힌다."
+    },
+    "plain": {
+      "ko": "이용자 몰래 기기 속 정보를 모아 밖으로 보내는 프로그램."
+    },
+    "firstSeen": "2026-12-30",
     "count": 1
   }
 ];
