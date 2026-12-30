@@ -19,7 +19,7 @@ SAB.glossary = [
       "en": "A program that calls tools, reads the results, and decides its next step without a human directing each move — unlike a chatbot, which answers once per question."
     },
     "firstSeen": "2026-09-01",
-    "count": 317,
+    "count": 323,
     "plain": {
       "ko": "목표를 주면 필요한 도구를 쓰며 여러 단계의 일을 수행하는 AI입니다."
     }
@@ -35,7 +35,7 @@ SAB.glossary = [
       "en": "The unit a model chops text into — roughly three-quarters of an English word. API pricing and length limits are both counted in tokens."
     },
     "firstSeen": "2026-09-01",
-    "count": 39,
+    "count": 40,
     "plain": {
       "ko": "AI가 글을 읽고 만들 때 나눠 처리하는 작은 글 조각입니다."
     }
@@ -83,7 +83,7 @@ SAB.glossary = [
       "en": "The field — and the property — of getting a model to act in line with human intent and values. Treated as a separate problem from raw capability."
     },
     "firstSeen": "2026-09-01",
-    "count": 43,
+    "count": 44,
     "plain": {
       "ko": "AI가 사람의 의도와 가치에 맞게 행동하도록 만드는 일입니다."
     }
@@ -99,7 +99,7 @@ SAB.glossary = [
       "en": "Deliberately attacking a model before release to surface harmful outputs and bypasses, run by internal teams or outside experts."
     },
     "firstSeen": "2026-09-01",
-    "count": 28,
+    "count": 29,
     "plain": {
       "ko": "문제를 미리 찾으려고 AI를 일부러 공격하거나 곤란한 질문을 하는 점검입니다."
     }
@@ -1020,7 +1020,7 @@ SAB.glossary = [
       "ko": "AI 계산용 컴퓨터를 빌려주는 일을 전문으로 하는 신생 클라우드 회사다."
     },
     "firstSeen": "2026-10-20",
-    "count": 5
+    "count": 6
   },
   {
     "id": "dns",
@@ -1272,7 +1272,7 @@ SAB.glossary = [
       "ko": "회사 업무 전반에 AI를 들여 일하는 방식을 바꾸는 일이다."
     },
     "firstSeen": "2026-11-01",
-    "count": 16
+    "count": 18
   },
   {
     "id": "credit-default-swap",
@@ -1426,7 +1426,7 @@ SAB.glossary = [
       "ko": "나라가 안보 때문에 특정 물건을 아무에게나 팔지 못하게 막는 제도."
     },
     "firstSeen": "2026-11-08",
-    "count": 13
+    "count": 14
   },
   {
     "id": "motion-retargeting",
@@ -1538,7 +1538,7 @@ SAB.glossary = [
       "ko": "AI 도구가 바깥 데이터나 서비스에 붙을 때 쓰는 공통 연결 규칙이다."
     },
     "firstSeen": "2026-11-13",
-    "count": 10
+    "count": 12
   },
   {
     "id": "responsible-scaling-policy",
@@ -1692,7 +1692,7 @@ SAB.glossary = [
       "ko": "내가 고친 코드를 팀 전체 코드에 합쳐도 되는지 동료에게 검토를 부탁하는 요청이다."
     },
     "firstSeen": "2026-11-24",
-    "count": 3
+    "count": 4
   },
   {
     "id": "minibinder",
@@ -1748,7 +1748,7 @@ SAB.glossary = [
       "ko": "로봇 같은 기계에 들어가 현실에서 직접 몸을 움직이는 인공지능."
     },
     "firstSeen": "2026-11-28",
-    "count": 12
+    "count": 13
   },
   {
     "id": "post-quantum-cryptography",
@@ -1860,7 +1860,7 @@ SAB.glossary = [
       "ko": "정부가 디지털 기술로 행정과 공공서비스를 더 낫게 만드는 일."
     },
     "firstSeen": "2026-12-07",
-    "count": 1
+    "count": 2
   },
   {
     "id": "lattice-based-cryptography",
@@ -2238,6 +2238,34 @@ SAB.glossary = [
       "ko": "이용자 몰래 기기 속 정보를 모아 밖으로 보내는 프로그램."
     },
     "firstSeen": "2026-12-30",
+    "count": 1
+  },
+  {
+    "id": "continuous-integration",
+    "term": {
+      "ko": "지속적 통합(CI)"
+    },
+    "definition": {
+      "ko": "개발자가 코드를 고쳐 올릴 때마다 프로그램을 자동으로 조립하고 검사하는 개발 방식이다. 여러 사람이 고친 내용을 자주 합치면서 문제를 일찍 찾아내는 것이 목적이다. 코드를 올리는 횟수가 늘면 검사에 드는 컴퓨터 사용량도 함께 늘어난다."
+    },
+    "plain": {
+      "ko": "코드를 고쳐 올릴 때마다 문제가 없는지 자동으로 검사하는 개발 방식이다."
+    },
+    "firstSeen": "2026-12-31",
+    "count": 1
+  },
+  {
+    "id": "model-weights",
+    "term": {
+      "ko": "모델 가중치"
+    },
+    "definition": {
+      "ko": "AI가 학습을 통해 얻은 수많은 숫자 값으로, 입력을 받았을 때 어떤 답을 낼지 결정한다. 이 값을 손에 넣으면 막대한 학습 비용을 들이지 않고도 같은 AI를 실행할 수 있다. 그래서 AI 기업이 가장 엄격하게 지키는 자산으로 꼽힌다."
+    },
+    "plain": {
+      "ko": "AI가 학습으로 얻은 숫자 묶음으로, 어떤 답을 낼지 정하는 핵심 정보다."
+    },
+    "firstSeen": "2026-12-31",
     "count": 1
   }
 ];
