@@ -19,7 +19,7 @@ SAB.glossary = [
       "en": "A program that calls tools, reads the results, and decides its next step without a human directing each move — unlike a chatbot, which answers once per question."
     },
     "firstSeen": "2026-09-01",
-    "count": 324,
+    "count": 326,
     "plain": {
       "ko": "목표를 주면 필요한 도구를 쓰며 여러 단계의 일을 수행하는 AI입니다."
     }
@@ -275,7 +275,7 @@ SAB.glossary = [
       "ko": "네트워크 내부에 있다는 이유만으로 사용자나 기기를 신뢰하지 않고, 접근 요청마다 신원과 권한을 다시 확인하는 보안 모델이다. 경계 방어가 뚫리면 내부가 무방비가 되는 기존 방식의 약점을 보완하기 위해 나왔다."
     },
     "firstSeen": "2026-09-07",
-    "count": 2,
+    "count": 3,
     "plain": {
       "ko": "회사 내부의 사용자나 기기라도 접근할 때마다 신원과 권한을 확인하는 보안 방식입니다."
     }
@@ -303,7 +303,7 @@ SAB.glossary = [
       "ko": "AI가 사람의 개입 없이 스스로 자신의 성능을 높이고, 그렇게 개선된 능력으로 다시 자신을 개선하는 과정을 뜻한다. 한 번 시작되면 개선 속도가 점점 빨라질 수 있어 통제 시점을 놓칠 위험이 안전 논의의 핵심 쟁점으로 꼽힌다."
     },
     "firstSeen": "2026-09-08",
-    "count": 21,
+    "count": 22,
     "plain": {
       "ko": "AI가 자신의 성능을 높이고, 개선된 능력으로 다시 자신을 개선하는 과정입니다."
     }
@@ -684,7 +684,7 @@ SAB.glossary = [
       "ko": "거의 모든 면에서 사람보다 훨씬 똑똑한 AI를 가리키는 말이다."
     },
     "firstSeen": "2026-09-30",
-    "count": 11
+    "count": 12
   },
   {
     "id": "world-model",
@@ -1272,7 +1272,7 @@ SAB.glossary = [
       "ko": "회사 업무 전반에 AI를 들여 일하는 방식을 바꾸는 일이다."
     },
     "firstSeen": "2026-11-01",
-    "count": 18
+    "count": 21
   },
   {
     "id": "credit-default-swap",
@@ -1426,7 +1426,7 @@ SAB.glossary = [
       "ko": "나라가 안보 때문에 특정 물건을 아무에게나 팔지 못하게 막는 제도."
     },
     "firstSeen": "2026-11-08",
-    "count": 14
+    "count": 15
   },
   {
     "id": "motion-retargeting",
@@ -1538,7 +1538,7 @@ SAB.glossary = [
       "ko": "AI 도구가 바깥 데이터나 서비스에 붙을 때 쓰는 공통 연결 규칙이다."
     },
     "firstSeen": "2026-11-13",
-    "count": 13
+    "count": 14
   },
   {
     "id": "responsible-scaling-policy",
@@ -1748,7 +1748,7 @@ SAB.glossary = [
       "ko": "로봇 같은 기계에 들어가 현실에서 직접 몸을 움직이는 인공지능."
     },
     "firstSeen": "2026-11-28",
-    "count": 14
+    "count": 15
   },
   {
     "id": "post-quantum-cryptography",
@@ -2266,6 +2266,34 @@ SAB.glossary = [
       "ko": "AI가 학습으로 얻은 숫자 묶음으로, 어떤 답을 낼지 정하는 핵심 정보다."
     },
     "firstSeen": "2026-12-31",
+    "count": 1
+  },
+  {
+    "id": "free-economic-zone",
+    "term": {
+      "ko": "경제자유구역"
+    },
+    "definition": {
+      "ko": "외국 기업과 투자를 끌어들이기 위해 정부가 따로 지정하는 지역이다. 이곳에 들어온 기업은 세금 감면이나 규제 완화 같은 혜택을 받을 수 있다. 지방자치단체는 기업 유치와 일자리 확대를 위해 지정을 추진한다."
+    },
+    "plain": {
+      "ko": "기업 투자를 끌어오려고 세금과 규제 부담을 덜어 주는 특별 지역이다."
+    },
+    "firstSeen": "2027-01-02",
+    "count": 1
+  },
+  {
+    "id": "small-modular-reactor",
+    "term": {
+      "ko": "소형모듈원자로(SMR)"
+    },
+    "definition": {
+      "ko": "기존 대형 원전보다 출력을 줄이고 크기를 작게 만든 원자로다. 주요 부품을 공장에서 만들어 현장에서 조립하는 방식을 지향한다. 전기를 많이 쓰는 데이터센터의 전력원 후보로도 거론된다."
+    },
+    "plain": {
+      "ko": "공장에서 부품을 만들어 현장에서 조립하는 작은 원자력 발전 설비다."
+    },
+    "firstSeen": "2027-01-02",
     "count": 1
   }
 ];
